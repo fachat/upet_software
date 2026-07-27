@@ -39,73 +39,79 @@ viccy.i65
    36 A:1000                                    VCCY_ALT1=40
    37 A:1000                                    VCCY_ALT2=41
 
-   39 A:1000                                    VCCY_MODE_DBL=%00000001
-   40 A:1000                                    VCCY_MODE_ILC=%00000010
-   41 A:1000                                    VCCY_MODE_PET=%00010000
-   42 A:1000                                    VCCY_MODE_TV=%00100000
-   43 A:1000                                    VCCY_MODE_60HZ=%01000000
-   44 A:1000                                    VCCY_MODE_80COL=%10000000
+   39 A:1000                                    VCCY_REGWIN_SEL=63
+   40 A:1000                                    VCCY_REGWIN_PALETTE=0
+   41 A:1000                                    VCCY_REGWIN_SPRITES=4
+   42 A:1000                                    VCCY_REGWIN_SPRTCOLS=6
 
-   46 A:1000                                    VCCY_CTRL_ATTR=%00000001
-   47 A:1000                                    VCCY_CTRL_BITMAP=%00000010
-   48 A:1000                                    VCCY_CTRL_EXT=%00000100
-   49 A:1000                                    VCCY_CTRL_DISPEN=%00010000
-   50 A:1000                                    VCCY_CTRL_PALSEL=%00100000
-   51 A:1000                                    VCCY_CTRL_REGMAP=%01000000
-   52 A:1000                                    VCCY_CTRL_COMPAT=%10000000
+   44 A:1000                                    VCCY_MODE_DBL=%00000001
+   45 A:1000                                    VCCY_MODE_ILC=%00000010
+   46 A:1000                                    VCCY_MODE_PET=%00010000
+   47 A:1000                                    VCCY_MODE_TV=%00100000
+   48 A:1000                                    VCCY_MODE_60HZ=%01000000
+   49 A:1000                                    VCCY_MODE_80COL=%10000000
 
-   54 A:1000                                    VCCY_ALT1_ACCESS=%00000001
-   55 A:1000                                    VCCY_ALT1_BITMAP=%00000010
-   56 A:1000                                    VCCY_ALT1_ATTR=%00000100
-   57 A:1000                                    VCCY_ALT1_EXT=%00001000
-   58 A:1000                                    VCCY_ALT1_EN_PAL=%00010000
-   59 A:1000                                    VCCY_ALT1_EN_MODES=%00100000
-   60 A:1000                                    VCCY_ALT1_EN_ATTR_ADDR=%01000000
-   61 A:1000                                    VCCY_ALT1_EN_VMEM_ADDR=%10000000
+   51 A:1000                                    VCCY_CTRL_ATTR=%00000001
+   52 A:1000                                    VCCY_CTRL_BITMAP=%00000010
+   53 A:1000                                    VCCY_CTRL_EXT=%00000100
+   54 A:1000                                    VCCY_CTRL_DISPEN=%00010000
+   55 A:1000                                    VCCY_CTRL_PALSEL=%00100000
+   56 A:1000                                    VCCY_CTRL_REGMAP=%01000000
+   57 A:1000                                    VCCY_CTRL_COMPAT=%10000000
 
-   63 A:1000                                    VCCY_ALT2_EN_HCONF=%01000000
-   64 A:1000                                    VCCY_ALT2_EN_ROWCNT=%10000000
+   59 A:1000                                    VCCY_ALT1_ACCESS=%00000001
+   60 A:1000                                    VCCY_ALT1_BITMAP=%00000010
+   61 A:1000                                    VCCY_ALT1_ATTR=%00000100
+   62 A:1000                                    VCCY_ALT1_EXT=%00001000
+   63 A:1000                                    VCCY_ALT1_EN_PAL=%00010000
+   64 A:1000                                    VCCY_ALT1_EN_MODES=%00100000
+   65 A:1000                                    VCCY_ALT1_EN_ATTR_ADDR=%01000000
+   66 A:1000                                    VCCY_ALT1_EN_VMEM_ADDR=%10000000
 
-   66 A:1000                                    VCCY_SPRT_BASE=42
-   67 A:1000                                    VCCY_SPRT_BRDR=43
-   68 A:1000                                    VCCY_SPRT_SPRT=44
-   69 A:1000                                    VCCY_SPRT_RSTR=45
-   70 A:1000                                    VCCY_SPRT_MCOL1=46
-   71 A:1000                                    VCCY_SPRT_MCOL2=47
+   68 A:1000                                    VCCY_ALT2_EN_HCONF=%01000000
+   69 A:1000                                    VCCY_ALT2_EN_ROWCNT=%10000000
 
-   73 A:1000                                    VCCY_SPRT_BASE_0=48
-   74 A:1000                                    VCCY_SPRT_BASE_1=52
-   75 A:1000                                    VCCY_SPRT_BASE_2=56
-   76 A:1000                                    VCCY_SPRT_BASE_3=60
-   77 A:1000                                    VCCY_SPRT_BASE_4=64
-   78 A:1000                                    VCCY_SPRT_BASE_5=68
-   79 A:1000                                    VCCY_SPRT_BASE_6=72
-   80 A:1000                                    VCCY_SPRT_BASE_7=76
+   71 A:1000                                    VCCY_SPRT_BASE=42
+   72 A:1000                                    VCCY_SPRT_BRDR=43
+   73 A:1000                                    VCCY_SPRT_SPRT=44
+   74 A:1000                                    VCCY_SPRT_RSTR=45
+   75 A:1000                                    VCCY_SPRT_MCOL1=46
+   76 A:1000                                    VCCY_SPRT_MCOL2=47
 
-   82 A:1000                                    VCCY_SPRT_COL_0=80
-   83 A:1000                                    VCCY_SPRT_COL_1=81
-   84 A:1000                                    VCCY_SPRT_COL_2=82
-   85 A:1000                                    VCCY_SPRT_COL_3=83
-   86 A:1000                                    VCCY_SPRT_COL_4=84
-   87 A:1000                                    VCCY_SPRT_COL_5=85
-   88 A:1000                                    VCCY_SPRT_COL_6=86
-   89 A:1000                                    VCCY_SPRT_COL_7=87
+   78 A:1000                                    VCCY_SPRT_BASE_0=64
+   79 A:1000                                    VCCY_SPRT_BASE_1=68
+   80 A:1000                                    VCCY_SPRT_BASE_2=72
+   81 A:1000                                    VCCY_SPRT_BASE_3=76
+   82 A:1000                                    VCCY_SPRT_BASE_4=80
+   83 A:1000                                    VCCY_SPRT_BASE_5=84
+   84 A:1000                                    VCCY_SPRT_BASE_6=88
+   85 A:1000                                    VCCY_SPRT_BASE_7=92
 
-   91 A:1000                                    SPRT_XPOS=0
-   92 A:1000                                    SPRT_YPOS=1
-   93 A:1000                                    SPRT_XYPOS=2
-   94 A:1000                                    SPRT_CTRL=3
+   87 A:1000                                    VCCY_SPRT_COL_0=64
+   88 A:1000                                    VCCY_SPRT_COL_1=65
+   89 A:1000                                    VCCY_SPRT_COL_2=66
+   90 A:1000                                    VCCY_SPRT_COL_3=67
+   91 A:1000                                    VCCY_SPRT_COL_4=68
+   92 A:1000                                    VCCY_SPRT_COL_5=69
+   93 A:1000                                    VCCY_SPRT_COL_6=70
+   94 A:1000                                    VCCY_SPRT_COL_7=71
 
-   96 A:1000                                    SPRT_CTRL_EN=%00000001
-   97 A:1000                                    SPRT_CTRL_XEXP=%00000010
-   98 A:1000                                    SPRT_CTRL_YEXP=%00000100
-   99 A:1000                                    SPRT_CTRL_MCOL=%00001000
-  100 A:1000                                    SPRT_CTRL_BGPRIO=%00010000
-  101 A:1000                                    SPRT_CTRL_BRPRIO=%00100000
-  102 A:1000                                    SPRT_CTRL_DRES=%01000000
-  103 A:1000                                    SPRT_CTRL_ALTPAL=%10000000
+   96 A:1000                                    SPRT_XPOS=0
+   97 A:1000                                    SPRT_YPOS=1
+   98 A:1000                                    SPRT_XYPOS=2
+   99 A:1000                                    SPRT_CTRL=3
 
-  105 A:1000                                    VCCY_PAL_BASE=88
+  101 A:1000                                    SPRT_CTRL_EN=%00000001
+  102 A:1000                                    SPRT_CTRL_XEXP=%00000010
+  103 A:1000                                    SPRT_CTRL_YEXP=%00000100
+  104 A:1000                                    SPRT_CTRL_MCOL=%00001000
+  105 A:1000                                    SPRT_CTRL_BGPRIO=%00010000
+  106 A:1000                                    SPRT_CTRL_BRPRIO=%00100000
+  107 A:1000                                    SPRT_CTRL_DRES=%01000000
+  108 A:1000                                    SPRT_CTRL_ALTPAL=%10000000
+
+  110 A:1000                                    VCCY_PAL_BASE=64
+  111 A:1000                                    VCCY_PAL_BASE_ALT=80
 
 updemo.a65
 
@@ -157,11 +163,11 @@ updemo.a65
    49 A:0410                           l1000                      ; start of program
 
    51 A:0410  78                                 sei 
-   52 A:0411  20 24 11                           jsr iniirq
+   52 A:0411  20 d4 10                           jsr iniirq
    53 A:0414                           loop      
-   54 A:0414  20 55 11                           jsr clrviccy
-   55 A:0417  20 04 12                           jsr clrscr
-   56 A:041a  20 d2 10                           jsr inichain
+   54 A:0414  20 05 11                           jsr clrviccy
+   55 A:0417  20 b4 11                           jsr clrscr
+   56 A:041a  20 82 10                           jsr inichain
    57 A:041d  58                                 cli 
 
    59 A:041e                                    ;lda #0
@@ -184,20 +190,20 @@ updemo.a65
    76 A:0445  20 bc 0a                           jsr demoreset
    77 A:0448  20 63 0a                           jsr demohires
    78 A:044b  20 cf 0c                           jsr demosprites
-   79 A:044e  20 4e 0e                           jsr demopalette
+   79 A:044e  20 28 0e                           jsr demopalette
    80 A:0451                                    ;jsr demodynpos
    81 A:0451                           endloop   
-   82 A:0451  20 60 12                           jsr wait
-   83 A:0454  20 60 12                           jsr wait
-   84 A:0457  20 60 12                           jsr wait
-   85 A:045a  20 60 12                           jsr wait
-   86 A:045d  20 60 12                           jsr wait
+   82 A:0451  20 10 12                           jsr wait
+   83 A:0454  20 10 12                           jsr wait
+   84 A:0457  20 10 12                           jsr wait
+   85 A:045a  20 10 12                           jsr wait
+   86 A:045d  20 10 12                           jsr wait
    87 A:0460                                    ;x jmp x
-   88 A:0460  20 cb 10                           jsr stopirq
+   88 A:0460  20 7b 10                           jsr stopirq
 
    96 A:0463  78                                 sei 
-   97 A:0464  20 a7 10                           jsr resetchain
-   98 A:0467  20 93 11                           jsr setviccy
+   97 A:0464  20 57 10                           jsr resetchain
+   98 A:0467  20 43 11                           jsr setviccy
    99 A:046a  4c 14 04                           jmp loop
 
   102 A:046d                                    ; ---------------------------------------------------------
@@ -205,8 +211,8 @@ updemo.a65
   104 A:046d                                     .( 
   105 A:046d  a9 77                    demo1     lda #<txt
   106 A:046f  a0 04                              ldy #>txt
-  107 A:0471  20 4f 12                           jsr txtout
-  108 A:0474  4c 60 12                           jmp wait
+  107 A:0471  20 ff 11                           jsr txtout
+  108 A:0474  4c 10 12                           jmp wait
 
   110 A:0477  13 11 11                 txt       .asc HOME,CRSD,CRSD
   111 A:047a  20 20 20 20 20 20 20 ...           .asc "           THE ULTRACPU BOARD ... ON THE WAY TO THE ULTIMATE PET!"
@@ -219,19 +225,19 @@ updemo.a65
   118 A:04bd                           demoborders 
   119 A:04bd  a9 e7                              lda #<txt
   120 A:04bf  a0 04                              ldy #>txt
-  121 A:04c1  20 4f 12                           jsr txtout
+  121 A:04c1  20 ff 11                           jsr txtout
 
   123 A:04c4  a9 e1                              lda #<itab
   124 A:04c6  a0 04                              ldy #>itab
-  125 A:04c8  20 65 10                           jsr addirq
+  125 A:04c8  20 15 10                           jsr addirq
 
   127 A:04cb  a2 22                              ldx #VCCY_BRDR_COL
   128 A:04cd  a9 05                              lda #5
-  129 A:04cf  20 4e 11                           jsr sreg
+  129 A:04cf  20 fe 10                           jsr sreg
 
-  131 A:04d2  ee f8 11                           inc vdctab+VCCY_BRDR_COL
+  131 A:04d2  ee a8 11                           inc vdctab+VCCY_BRDR_COL
 
-  133 A:04d5  4c 60 12                           jmp wait
+  133 A:04d5  4c 10 12                           jmp wait
 
   135 A:04d8                           idemo5    
   136 A:04d8  a9 22                              lda #VCCY_BRDR_COL
@@ -254,7 +260,7 @@ updemo.a65
   153 A:0518                           demovdc   
   154 A:0518  a9 4a                              lda #<txt
   155 A:051a  a0 05                              ldy #>txt
-  156 A:051c  20 4f 12                           jsr txtout
+  156 A:051c  20 ff 11                           jsr txtout
 
   158 A:051f  a0 00                              ldy #0
   159 A:0521  98                       l0        tya 
@@ -265,14 +271,14 @@ updemo.a65
 
   165 A:052a  a9 44                              lda #<itab
   166 A:052c  a0 05                              ldy #>itab
-  167 A:052e  20 65 10                           jsr addirq
+  167 A:052e  20 15 10                           jsr addirq
 
-  169 A:0531  4c 60 12                           jmp wait
+  169 A:0531  4c 10 12                           jmp wait
 
   171 A:0534                           idemo2    
   172 A:0534  a2 20                              ldx #VCCY_CTRL
   173 A:0536  a9 11                              lda #VCCY_CTRL_DISPEN+VCCY_CTRL_ATTR
-  174 A:0538  20 4e 11                           jsr sreg                ; disable ColourPet mode, enable attribute mode
+  174 A:0538  20 fe 10                           jsr sreg                ; disable ColourPet mode, enable attribute mode
 
   176 A:053b  a9 22                              lda #VCCY_BRDR_COL
   177 A:053d  8d 80 e8                           sta VDC
@@ -293,7 +299,7 @@ updemo.a65
   193 A:0586                           democpet  
   194 A:0586  a9 b8                              lda #<txt
   195 A:0588  a0 05                              ldy #>txt
-  196 A:058a  20 4f 12                           jsr txtout
+  196 A:058a  20 ff 11                           jsr txtout
 
   198 A:058d  a0 00                              ldy #0
   199 A:058f  98                       l0        tya 
@@ -304,14 +310,14 @@ updemo.a65
 
   205 A:0598  a9 b2                              lda #<itab
   206 A:059a  a0 05                              ldy #>itab
-  207 A:059c  20 65 10                           jsr addirq
+  207 A:059c  20 15 10                           jsr addirq
 
-  209 A:059f  4c 60 12                           jmp wait
+  209 A:059f  4c 10 12                           jmp wait
 
   211 A:05a2                           idemo3    
   212 A:05a2  a2 20                              ldx #VCCY_CTRL
   213 A:05a4  a9 14                              lda #20
-  214 A:05a6  20 4e 11                           jsr sreg                ; enable ColourPet mode, disabel attr. mode
+  214 A:05a6  20 fe 10                           jsr sreg                ; enable ColourPet mode, disabel attr. mode
   215 A:05a9                                    ; ldx #VCCY_HSCRL
   216 A:05a9                                    ; lda #0+16
   217 A:05a9                                    ; jsr sreg ; disable VDC attribute mode
@@ -335,7 +341,7 @@ updemo.a65
   235 A:05e8                           demomcol  
   236 A:05e8  a9 1a                              lda #<txt
   237 A:05ea  a0 06                              ldy #>txt
-  238 A:05ec  20 4f 12                           jsr txtout
+  238 A:05ec  20 ff 11                           jsr txtout
 
   240 A:05ef  a0 00                              ldy #0
   241 A:05f1  98                       l0        tya 
@@ -346,14 +352,14 @@ updemo.a65
 
   247 A:05fa  a9 14                              lda #<itab
   248 A:05fc  a0 06                              ldy #>itab
-  249 A:05fe  20 65 10                           jsr addirq
+  249 A:05fe  20 15 10                           jsr addirq
 
-  251 A:0601  4c 60 12                           jmp wait
+  251 A:0601  4c 10 12                           jmp wait
 
   253 A:0604                           idemo3    
   254 A:0604  a2 20                              ldx #VCCY_CTRL
   255 A:0606  a9 15                              lda #20+1
-  256 A:0608  20 4e 11                           jsr sreg                ; enable multicol mode 
+  256 A:0608  20 fe 10                           jsr sreg                ; enable multicol mode 
   257 A:060b                                    ; ldx #VCCY_HSCRL
   258 A:060b                                    ; lda #64+16
   259 A:060b                                    ; jsr sreg ; enable VDC attribute mode (+cpet =multicolour)
@@ -377,25 +383,25 @@ updemo.a65
   277 A:063a                           demoilace 
   278 A:063a  a9 68                              lda #<txt
   279 A:063c  a0 06                              ldy #>txt
-  280 A:063e  20 4f 12                           jsr txtout
+  280 A:063e  20 ff 11                           jsr txtout
 
   282 A:0641  a9 62                              lda #<itab
   283 A:0643  a0 06                              ldy #>itab
-  284 A:0645  20 65 10                           jsr addirq
+  284 A:0645  20 15 10                           jsr addirq
 
-  286 A:0648  4c 60 12                           jmp wait
+  286 A:0648  4c 10 12                           jmp wait
 
   288 A:064b                           idemo4    
   289 A:064b  a2 20                              ldx #VCCY_CTRL
   290 A:064d  a9 14                              lda #20
-  291 A:064f  20 4e 11                           jsr sreg                ; enable attrib mode 
+  291 A:064f  20 fe 10                           jsr sreg                ; enable attrib mode 
   292 A:0652                                    ; ldx #VCCY_HSCRL
   293 A:0652                                    ; lda #16
   294 A:0652                                    ; jsr sreg
 
   296 A:0652  a2 08                              ldx #VCCY_MODE
   297 A:0654  a9 82                              lda #2+128
-  298 A:0656  20 4e 11                           jsr sreg                ; interlace mode
+  298 A:0656  20 fe 10                           jsr sreg                ; interlace mode
 
   300 A:0659  a9 22                              lda #VCCY_BRDR_COL
   301 A:065b  8d 80 e8                           sta VDC
@@ -416,22 +422,22 @@ updemo.a65
   316 A:0685                           democursor 
   317 A:0685  a9 b3                              lda #<txt
   318 A:0687  a0 06                              ldy #>txt
-  319 A:0689  20 4f 12                           jsr txtout
+  319 A:0689  20 ff 11                           jsr txtout
 
   321 A:068c  a9 ad                              lda #<itab
   322 A:068e  a0 06                              ldy #>itab
-  323 A:0690  20 65 10                           jsr addirq
+  323 A:0690  20 15 10                           jsr addirq
 
-  325 A:0693  4c 60 12                           jmp wait
+  325 A:0693  4c 10 12                           jmp wait
 
   327 A:0696                           idemo5    
   328 A:0696  a2 0a                              ldx #10
   329 A:0698  a9 40                              lda #0+64       ; cursor blink on 
-  330 A:069a  20 4e 11                           jsr sreg
+  330 A:069a  20 fe 10                           jsr sreg
 
   332 A:069d  a2 08                              ldx #VCCY_MODE
   333 A:069f  a9 80                              lda #128
-  334 A:06a1  20 4e 11                           jsr sreg                ; interlace mode off
+  334 A:06a1  20 fe 10                           jsr sreg                ; interlace mode off
 
   336 A:06a4  a9 22                              lda #VCCY_BRDR_COL
   337 A:06a6  8d 80 e8                           sta VDC
@@ -452,28 +458,28 @@ updemo.a65
   353 A:06d1                           demohwpos 
   354 A:06d1  a9 0e                              lda #<txt
   355 A:06d3  a0 07                              ldy #>txt
-  356 A:06d5  20 4f 12                           jsr txtout
+  356 A:06d5  20 ff 11                           jsr txtout
 
   358 A:06d8  a9 08                              lda #<itab
   359 A:06da  a0 07                              ldy #>itab
-  360 A:06dc  20 65 10                           jsr addirq
+  360 A:06dc  20 15 10                           jsr addirq
 
-  362 A:06df  4c 60 12                           jmp wait
+  362 A:06df  4c 10 12                           jmp wait
 
   364 A:06e2                           idemo5    
   365 A:06e2  a2 26                              ldx #VCCY_HPOS
-  366 A:06e4  ad fc 11                           lda vdctab+VCCY_HPOS
+  366 A:06e4  ad ac 11                           lda vdctab+VCCY_HPOS
   367 A:06e7  18                                 clc 
-  368 A:06e8  6d 03 12                           adc dynhoff
+  368 A:06e8  6d b3 11                           adc dynhoff
   369 A:06eb  18                                 clc 
   370 A:06ec  69 03                              adc #3             ; shift three to the right
-  371 A:06ee  20 4e 11                           jsr sreg
+  371 A:06ee  20 fe 10                           jsr sreg
   372 A:06f1  a2 01                              ldx #VCCY_HDISP
   373 A:06f3  a9 3c                              lda #60             ; only 60 chars
-  374 A:06f5  20 4e 11                           jsr sreg
+  374 A:06f5  20 fe 10                           jsr sreg
   375 A:06f8  a2 1b                              ldx #VCCY_ROW_INC
   376 A:06fa  a9 14                              lda #20             ; compensate
-  377 A:06fc  20 4e 11                           jsr sreg
+  377 A:06fc  20 fe 10                           jsr sreg
 
   379 A:06ff  a9 22                              lda #VCCY_BRDR_COL
   380 A:0701  8d 80 e8                           sta VDC
@@ -494,26 +500,26 @@ updemo.a65
   395 A:073a                           demohscrl 
   396 A:073a  a9 81                              lda #<txt
   397 A:073c  a0 07                              ldy #>txt
-  398 A:073e  20 4f 12                           jsr txtout
+  398 A:073e  20 ff 11                           jsr txtout
 
   400 A:0741  a9 7b                              lda #<itab
   401 A:0743  a0 07                              ldy #>itab
-  402 A:0745  20 65 10                           jsr addirq
+  402 A:0745  20 15 10                           jsr addirq
 
-  404 A:0748  4c 60 12                           jmp wait
+  404 A:0748  4c 10 12                           jmp wait
 
   406 A:074b                           idemo5    
   407 A:074b  a2 26                              ldx #VCCY_HPOS
-  408 A:074d  ad fc 11                           lda vdctab+VCCY_HPOS            ; reset shift
+  408 A:074d  ad ac 11                           lda vdctab+VCCY_HPOS            ; reset shift
   409 A:0750  18                                 clc 
-  410 A:0751  6d 03 12                           adc dynhoff
-  411 A:0754  20 4e 11                           jsr sreg
+  410 A:0751  6d b3 11                           adc dynhoff
+  411 A:0754  20 fe 10                           jsr sreg
   412 A:0757  a2 01                              ldx #VCCY_HDISP
   413 A:0759  a9 50                              lda #80             ; reset chars to 80
-  414 A:075b  20 4e 11                           jsr sreg
+  414 A:075b  20 fe 10                           jsr sreg
   415 A:075e  a2 1b                              ldx #VCCY_ROW_INC
   416 A:0760  a9 00                              lda #0             ; reset compensate
-  417 A:0762  20 4e 11                           jsr sreg
+  417 A:0762  20 fe 10                           jsr sreg
 
   419 A:0765  a2 19                              ldx #VCCY_HSCRL
   420 A:0767  a5 09                              lda cnt2
@@ -522,7 +528,7 @@ updemo.a65
   423 A:076b  4a                                 lsr 
   424 A:076c  4a                                 lsr 
   425 A:076d  09 10                              ora #16
-  426 A:076f  20 4e 11                           jsr sreg
+  426 A:076f  20 fe 10                           jsr sreg
 
   428 A:0772  a9 22                              lda #VCCY_BRDR_COL
   429 A:0774  8d 80 e8                           sta VDC
@@ -545,30 +551,30 @@ updemo.a65
   446 A:07a9                           demovert  
   447 A:07a9  a9 fc                              lda #<txt
   448 A:07ab  a0 07                              ldy #>txt
-  449 A:07ad  20 4f 12                           jsr txtout
+  449 A:07ad  20 ff 11                           jsr txtout
 
   451 A:07b0  a9 68                              lda #<itab3
   452 A:07b2  a0 08                              ldy #>itab3
-  453 A:07b4  20 82 10                           jsr insirq
+  453 A:07b4  20 32 10                           jsr insirq
 
   455 A:07b7  a9 4b                              lda #<itab2
   456 A:07b9  a0 08                              ldy #>itab2
-  457 A:07bb  20 82 10                           jsr insirq
+  457 A:07bb  20 32 10                           jsr insirq
 
   459 A:07be  a9 f6                              lda #<itab
   460 A:07c0  a0 07                              ldy #>itab
-  461 A:07c2  20 82 10                           jsr insirq
+  461 A:07c2  20 32 10                           jsr insirq
 
   463 A:07c5  a9 7e                              lda #<itabres
   464 A:07c7  a0 08                              ldy #>itabres
-  465 A:07c9  20 65 10                           jsr addirq
+  465 A:07c9  20 15 10                           jsr addirq
 
-  467 A:07cc  4c 60 12                           jmp wait
+  467 A:07cc  4c 10 12                           jmp wait
 
   469 A:07cf                           idemo5    
   470 A:07cf  a2 19                              ldx #VCCY_HSCRL
   471 A:07d1  a9 10                              lda #16
-  472 A:07d3  20 4e 11                           jsr sreg
+  472 A:07d3  20 fe 10                           jsr sreg
 
   474 A:07d6  a5 09                              lda cnt2
   475 A:07d8  29 e0                              and #%11100000
@@ -583,7 +589,7 @@ updemo.a65
   484 A:07e5  8d a8 07                 x1        sta cur
 
   486 A:07e8  a2 18                              ldx #VCCY_VSCRL
-  487 A:07ea  20 4e 11                           jsr sreg
+  487 A:07ea  20 fe 10                           jsr sreg
   488 A:07ed                                    ;sta $8002
   489 A:07ed                           noinc     
   490 A:07ed  a9 22                              lda #VCCY_BRDR_COL
@@ -602,7 +608,7 @@ updemo.a65
   503 A:0838  ad a8 07                           lda cur
   504 A:083b  69 07                              adc #7
   505 A:083d  a2 09                              ldx #VCCY_CHEIGHT
-  506 A:083f  20 4e 11                           jsr sreg
+  506 A:083f  20 fe 10                           jsr sreg
 
   508 A:0842  a2 22                              ldx #VCCY_BRDR_COL
   509 A:0844  8e 80 e8                           stx VDC
@@ -616,11 +622,11 @@ updemo.a65
   517 A:0851                           idemo3    
   518 A:0851  a2 09                              ldx #VCCY_CHEIGHT
   519 A:0853  a9 08                              lda #8
-  520 A:0855  20 4e 11                           jsr sreg
+  520 A:0855  20 fe 10                           jsr sreg
 
   522 A:0858  a2 18                              ldx #VCCY_VSCRL
   523 A:085a  a9 00                              lda #0
-  524 A:085c  20 4e 11                           jsr sreg
+  524 A:085c  20 fe 10                           jsr sreg
 
   526 A:085f  a2 22                              ldx #VCCY_BRDR_COL
   527 A:0861  8e 80 e8                           stx VDC
@@ -634,7 +640,7 @@ updemo.a65
   536 A:086e                           idemores  
   537 A:086e  a2 19                              ldx #VCCY_HSCRL
   538 A:0870  a9 10                              lda #16
-  539 A:0872  20 4e 11                           jsr sreg
+  539 A:0872  20 fe 10                           jsr sreg
   540 A:0875  a2 22                              ldx #VCCY_BRDR_COL
   541 A:0877  8e 80 e8                           stx VDC
   542 A:087a  ee 81 e8                           inc VDC+1
@@ -652,23 +658,23 @@ updemo.a65
   555 A:0884                           demo4080  
   556 A:0884  a9 b8                              lda #<txt
   557 A:0886  a0 08                              ldy #>txt
-  558 A:0888  20 4f 12                           jsr txtout
+  558 A:0888  20 ff 11                           jsr txtout
 
   560 A:088b  a9 b2                              lda #<itab
   561 A:088d  a0 08                              ldy #>itab
-  562 A:088f  20 65 10                           jsr addirq
+  562 A:088f  20 15 10                           jsr addirq
 
-  564 A:0892  4c 60 12                           jmp wait
+  564 A:0892  4c 10 12                           jmp wait
 
   566 A:0895  a2 08                    idemo5    ldx #VCCY_MODE
   567 A:0897  a9 00                              lda #0
-  568 A:0899  20 4e 11                           jsr sreg
+  568 A:0899  20 fe 10                           jsr sreg
 
   570 A:089c  a2 01                              ldx #VCCY_HDISP
   571 A:089e  a9 28                              lda #40             ; 40 cols per line
-  572 A:08a0  20 4e 11                           jsr sreg
+  572 A:08a0  20 fe 10                           jsr sreg
   573 A:08a3  a2 1b                              ldx #VCCY_ROW_INC               ; compensate 40 chars 
-  574 A:08a5  20 4e 11                           jsr sreg
+  574 A:08a5  20 fe 10                           jsr sreg
 
   576 A:08a8  a9 22                              lda #VCCY_BRDR_COL
   577 A:08aa  8d 80 e8                           sta VDC
@@ -691,17 +697,17 @@ updemo.a65
   594 A:08dc                           demo50rows 
   595 A:08dc  a9 f4                              lda #<txt
   596 A:08de  a0 08                              ldy #>txt
-  597 A:08e0  20 4f 12                           jsr txtout
+  597 A:08e0  20 ff 11                           jsr txtout
 
   599 A:08e3  a9 4b                              lda #<itab
   600 A:08e5  a0 09                              ldy #>itab
-  601 A:08e7  20 65 10                           jsr addirq
+  601 A:08e7  20 15 10                           jsr addirq
 
   603 A:08ea  a9 58                              lda #<itab2
   604 A:08ec  a0 09                              ldy #>itab2
-  605 A:08ee  20 65 10                           jsr addirq
+  605 A:08ee  20 15 10                           jsr addirq
 
-  607 A:08f1  4c 60 12                           jmp wait
+  607 A:08f1  4c 10 12                           jmp wait
 
   609 A:08f4  20 20 20 20 20 20 20 ... txt       .asc "           * 50 ROW MODES - UP TO 88","x"-32,"71 CHARS"
   610 A:0921  0d 00                              .asc CR,0
@@ -714,14 +720,14 @@ updemo.a65
 
   618 A:092d  a2 08                              ldx #VCCY_MODE
   619 A:092f  a9 83                              lda #128+3       ; 50x80 mode
-  620 A:0931  20 4e 11                           jsr sreg
+  620 A:0931  20 fe 10                           jsr sreg
 
   622 A:0934  a2 01                              ldx #VCCY_HDISP
   623 A:0936  a9 50                              lda #80             ; reset 40 cols per line
-  624 A:0938  20 4e 11                           jsr sreg
+  624 A:0938  20 fe 10                           jsr sreg
   625 A:093b  a9 00                              lda #0
   626 A:093d  a2 1b                              ldx #VCCY_ROW_INC               ; reset compensate 40 chars 
-  627 A:093f  20 4e 11                           jsr sreg
+  627 A:093f  20 fe 10                           jsr sreg
 
   629 A:0942  a9 22                              lda #VCCY_BRDR_COL
   630 A:0944  8d 80 e8                           sta VDC
@@ -734,7 +740,7 @@ updemo.a65
 
   638 A:0951  a2 08                    idemox    ldx #VCCY_MODE
   639 A:0953  a9 80                              lda #128
-  640 A:0955  4c 4e 11                           jmp sreg
+  640 A:0955  4c fe 10                           jmp sreg
 
   642 A:0958  50 09                    itab2     .word idemox-1
   643 A:095a  50 01                              .word 316+20+OFFSET70
@@ -747,17 +753,17 @@ updemo.a65
   650 A:095e                           democset  
   651 A:095e  a9 20                              lda #<txt
   652 A:0960  a0 0a                              ldy #>txt
-  653 A:0962  20 4f 12                           jsr txtout
+  653 A:0962  20 ff 11                           jsr txtout
 
   655 A:0965  a9 98                              lda #<itab
   656 A:0967  a0 09                              ldy #>itab
-  657 A:0969  20 65 10                           jsr addirq
+  657 A:0969  20 15 10                           jsr addirq
 
   659 A:096c  a9 1a                              lda #<itab2
   660 A:096e  a0 0a                              ldy #>itab2
-  661 A:0970  20 65 10                           jsr addirq
+  661 A:0970  20 15 10                           jsr addirq
 
-  663 A:0973  4c 60 12                           jmp wait
+  663 A:0973  4c 10 12                           jmp wait
 
   665 A:0976                           idemo5    
   666 A:0976  a2 25                              ldx #VCCY_SYNC
@@ -767,11 +773,11 @@ updemo.a65
 
   671 A:0980  a2 08                              ldx #VCCY_MODE
   672 A:0982  a9 80                              lda #128             ; 25x80 mode
-  673 A:0984  20 4e 11                           jsr sreg
+  673 A:0984  20 fe 10                           jsr sreg
 
   675 A:0987  a2 09                              ldx #VCCY_CHEIGHT
   676 A:0989  a9 0b                              lda #11             ; 12 rasterlines/char
-  677 A:098b  20 4e 11                           jsr sreg
+  677 A:098b  20 fe 10                           jsr sreg
 
   679 A:098e  a9 22                              lda #VCCY_BRDR_COL
   680 A:0990  8d 80 e8                           sta VDC
@@ -786,7 +792,7 @@ updemo.a65
 
   690 A:099e  a2 09                    idemox    ldx #VCCY_CHEIGHT
   691 A:09a0  a9 08                              lda #8             ; 9 rasterlines/char
-  692 A:09a2  20 4e 11                           jsr sreg
+  692 A:09a2  20 fe 10                           jsr sreg
 
   694 A:09a5  a5 09                              lda cnt2
   695 A:09a7  29 0f                              and #15
@@ -834,14 +840,14 @@ updemo.a65
   737 A:09e6  e5 06                              sbc tmp
   738 A:09e8  d0 0e                              bne store
   739 A:09ea  a9 01                              lda #1
-  740 A:09ec  8d ed 11                           sta vdctab+VCCY_CHR_VDISP            ; initialize next mode
+  740 A:09ec  8d 9d 11                           sta vdctab+VCCY_CHR_VDISP            ; initialize next mode
   741 A:09ef  a9 08                              lda #8
   742 A:09f1  d0 05                              bne store
 
   744 A:09f3  a2 17                    m         ldx #VCCY_CHR_VDISP
   745 A:09f5  18                                 clc 
   746 A:09f6  69 01                              adc #1
-  747 A:09f8  9d d6 11                 store     sta vdctab,x
+  747 A:09f8  9d 86 11                 store     sta vdctab,x
   748 A:09fb                                     .) 
   749 A:09fb                           checkmode .( 
   750 A:09fb  a5 09                              lda cnt2
@@ -877,13 +883,13 @@ updemo.a65
   781 A:0a63                           demohires 
   782 A:0a63  a9 75                              lda #<txt
   783 A:0a65  a0 0a                              ldy #>txt
-  784 A:0a67  20 4f 12                           jsr txtout
+  784 A:0a67  20 ff 11                           jsr txtout
 
   786 A:0a6a  a9 01                              lda #1
   787 A:0a6c  8d b8 0a                           sta resmode
   788 A:0a6f  8d b9 0a                           sta rescnt
 
-  790 A:0a72  4c 60 12                           jmp wait
+  790 A:0a72  4c 10 12                           jmp wait
 
   792 A:0a75  20 20 20 20 20 20 20 ... txt       .asc "           * HIRES (SINGLE COLOUR, ATTRIBUTE, FG/BG, MULTI) MODES"
   793 A:0ab6  0d 00                              .asc CR,0
@@ -907,15 +913,15 @@ updemo.a65
 
   812 A:0ac4  a9 8a                              lda #<txt
   813 A:0ac6  a0 0c                              ldy #>txt
-  814 A:0ac8  20 4f 12                           jsr txtout
+  814 A:0ac8  20 ff 11                           jsr txtout
 
   816 A:0acb  a9 55                              lda #<itab
   817 A:0acd  a0 0c                              ldy #>itab
-  818 A:0acf  20 65 10                           jsr addirq
+  818 A:0acf  20 15 10                           jsr addirq
 
   820 A:0ad2  a9 84                              lda #<itabc
   821 A:0ad4  a0 0c                              ldy #>itabc
-  822 A:0ad6  20 65 10                           jsr addirq
+  822 A:0ad6  20 15 10                           jsr addirq
 
   824 A:0ad9                                    ; set hires buffer
   825 A:0ad9  08                                 php 
@@ -997,7 +1003,7 @@ updemo.a65
   901 A:0b45                                     .as 
   902 A:0b45  28                                 plp 
 
-  904 A:0b46  4c 60 12                           jmp wait
+  904 A:0b46  4c 10 12                           jmp wait
 
   906 A:0b49                                     .al 
   907 A:0b49                                     .xl 
@@ -1055,7 +1061,7 @@ updemo.a65
   959 A:0b97                           idemo5                     ; if alt registers are set during raster match, they are effective in the next rasterline already!
   960 A:0b97  a2 28                              ldx #VCCY_ALT1
   961 A:0b99  a9 01                              lda #1
-  962 A:0b9b  20 4e 11                           jsr sreg
+  962 A:0b9b  20 fe 10                           jsr sreg
 
   964 A:0b9e  ad b8 0a                           lda resmode
   965 A:0ba1  f0 3e                              beq text
@@ -1066,24 +1072,24 @@ updemo.a65
   970 A:0ba8                           hres1     
   971 A:0ba8  a2 0c                              ldx #VCCY_MEM_STRT_H
   972 A:0baa  a9 40                              lda #>$4000
-  973 A:0bac  20 4e 11                           jsr sreg
+  973 A:0bac  20 fe 10                           jsr sreg
   974 A:0baf  e8                                 inx 
   975 A:0bb0  a9 00                              lda #<$4000
-  976 A:0bb2  20 4e 11                           jsr sreg
+  976 A:0bb2  20 fe 10                           jsr sreg
 
   978 A:0bb5  a2 14                              ldx #VCCY_ATT_STRT_H
   979 A:0bb7  a9 d1                              lda #>$d000+5*80
-  980 A:0bb9  20 4e 11                           jsr sreg
+  980 A:0bb9  20 fe 10                           jsr sreg
   981 A:0bbc  e8                                 inx 
   982 A:0bbd  a9 90                              lda #<$d000+5*80
-  983 A:0bbf  20 4e 11                           jsr sreg
+  983 A:0bbf  20 fe 10                           jsr sreg
 
   985 A:0bc2  88                                 dey 
   986 A:0bc3  d0 0a                              bne hres2
 
   988 A:0bc5  a9 e2                              lda #128+64+32+2
   989 A:0bc7  a2 28                    set       ldx #VCCY_ALT1
-  990 A:0bc9  20 4e 11                           jsr sreg                ; disable ColourPet mode
+  990 A:0bc9  20 fe 10                           jsr sreg                ; disable ColourPet mode
 
   992 A:0bcc  4c 05 0c                           jmp common
 
@@ -1105,28 +1111,28 @@ updemo.a65
  1009 A:0be1                           text      
  1010 A:0be1  a2 0c                              ldx #VCCY_MEM_STRT_H
  1011 A:0be3  a9 91                              lda #>$9000+5*80
- 1012 A:0be5  20 4e 11                           jsr sreg
+ 1012 A:0be5  20 fe 10                           jsr sreg
  1013 A:0be8  e8                                 inx 
  1014 A:0be9  a9 90                              lda #<$9000+5*80
- 1015 A:0beb  20 4e 11                           jsr sreg
+ 1015 A:0beb  20 fe 10                           jsr sreg
 
  1017 A:0bee  a2 14                              ldx #VCCY_ATT_STRT_H
  1018 A:0bf0  a9 d1                              lda #>$d000+5*80
- 1019 A:0bf2  20 4e 11                           jsr sreg
+ 1019 A:0bf2  20 fe 10                           jsr sreg
  1020 A:0bf5  e8                                 inx 
  1021 A:0bf6  a9 90                              lda #<$d000+5*80
- 1022 A:0bf8  20 4e 11                           jsr sreg
+ 1022 A:0bf8  20 fe 10                           jsr sreg
 
  1024 A:0bfb  a2 28                              ldx #VCCY_ALT1
  1025 A:0bfd  a9 e8                              lda #128+64+32+8
- 1026 A:0bff  20 4e 11                           jsr sreg                ; disable ColourPet mode
+ 1026 A:0bff  20 fe 10                           jsr sreg                ; disable ColourPet mode
 
  1028 A:0c02  4c 05 0c                           jmp common
 
  1030 A:0c05                           common    
  1031 A:0c05  a9 80                              lda #128
  1032 A:0c07  a2 29                              ldx #VCCY_ALT2
- 1033 A:0c09  20 4e 11                           jsr sreg
+ 1033 A:0c09  20 fe 10                           jsr sreg
 
  1035 A:0c0c  ad b8 0a                           lda resmode
  1036 A:0c0f  f0 19                              beq noinc
@@ -1175,11 +1181,11 @@ updemo.a65
  1079 A:0c5b                           iclr      
  1080 A:0c5b  a2 28                              ldx #VCCY_ALT1
  1081 A:0c5d  a9 00                              lda #0
- 1082 A:0c5f  20 4e 11                           jsr sreg
+ 1082 A:0c5f  20 fe 10                           jsr sreg
 
  1084 A:0c62  a2 29                              ldx #VCCY_ALT2
  1085 A:0c64  a9 00                              lda #0
- 1086 A:0c66  20 4e 11                           jsr sreg
+ 1086 A:0c66  20 fe 10                           jsr sreg
 
  1088 A:0c69  ad bb 0a                           lda cur
  1089 A:0c6c  18                                 clc 
@@ -1212,13 +1218,13 @@ updemo.a65
 
  1117 A:0ccf                                     .( 
  1118 A:0ccf                           demosprites 
- 1119 A:0ccf  a9 bf                              lda #<txt
+ 1119 A:0ccf  a9 99                              lda #<txt
  1120 A:0cd1  a0 0d                              ldy #>txt
- 1121 A:0cd3  20 4f 12                           jsr txtout
+ 1121 A:0cd3  20 ff 11                           jsr txtout
 
  1123 A:0cd6                                     .( 
  1124 A:0cd6  a2 3f                              ldx #63             ; sprite data
- 1125 A:0cd8  bd ff 0d                 l         lda s_balloon,x
+ 1125 A:0cd8  bd d9 0d                 l         lda s_balloon,x
  1126 A:0cdb  9f 00 80 08                        sta $088000,x
  1127 A:0cdf  ca                                 dex 
  1128 A:0ce0  10 f6                              bpl l
@@ -1229,833 +1235,792 @@ updemo.a65
 
  1134 A:0ce8                                    ; alternate palette for the sprite
  1135 A:0ce8                                     .( 
- 1136 A:0ce8                                    ; enable access to alternate palette
- 1137 A:0ce8  a2 28                              ldx #VCCY_ALT1
- 1138 A:0cea  a9 01                              lda #1
- 1139 A:0cec  20 4e 11                           jsr sreg
-
- 1141 A:0cef                                    ; access first half of the palette
- 1142 A:0cef  a2 20                              ldx #VCCY_CTRL
- 1143 A:0cf1  8e 80 e8                           stx VDC
- 1144 A:0cf4  ad 81 e8                           lda VDC+1
- 1145 A:0cf7  29 df                              and #%11011111
- 1146 A:0cf9  8d 81 e8                           sta VDC+1
-
- 1148 A:0cfc                                    ; first half of palette
- 1149 A:0cfc  a9 58                              lda #VCCY_PAL_BASE
- 1150 A:0cfe  8d 80 e8                           sta VDC
- 1151 A:0d01  a2 00                              ldx #0
- 1152 A:0d03  bd 3e 0e                 l         lda sprite_pal,x
- 1153 A:0d06  8d 83 e8                           sta VDC+3
- 1154 A:0d09  e8                                 inx 
- 1155 A:0d0a  e0 08                              cpx #8
- 1156 A:0d0c  90 f5                              bcc l
-
- 1158 A:0d0e                                    ; access second half of the palette
- 1159 A:0d0e  a9 20                              lda #VCCY_CTRL
- 1160 A:0d10  8d 80 e8                           sta VDC
- 1161 A:0d13  ad 81 e8                           lda VDC+1
- 1162 A:0d16  09 20                              ora #%00100000
- 1163 A:0d18  8d 81 e8                           sta VDC+1
-
- 1165 A:0d1b                                    ; second half of palette
- 1166 A:0d1b  a9 58                              lda #VCCY_PAL_BASE
- 1167 A:0d1d  8d 80 e8                           sta VDC
- 1168 A:0d20  bd 3e 0e                 l2        lda sprite_pal,x
- 1169 A:0d23  8d 83 e8                           sta VDC+3
- 1170 A:0d26  e8                                 inx 
- 1171 A:0d27  e0 10                              cpx #16
- 1172 A:0d29  90 f5                              bcc l2
-
- 1174 A:0d2b                                    ; access first half of the palette again
- 1175 A:0d2b  a9 20                              lda #VCCY_CTRL
- 1176 A:0d2d  8d 80 e8                           sta VDC
- 1177 A:0d30  ad 81 e8                           lda VDC+1
- 1178 A:0d33  29 df                              and #%11011111
- 1179 A:0d35  8d 81 e8                           sta VDC+1
-
- 1181 A:0d38                                    ; restore normal registers
- 1182 A:0d38  a2 28                              ldx #VCCY_ALT1
- 1183 A:0d3a  a9 00                              lda #0
- 1184 A:0d3c  20 4e 11                           jsr sreg
- 1185 A:0d3f                                     .) 
-
- 1187 A:0d3f  a2 30                              ldx #VCCY_SPRT_BASE_0+SPRT_XPOS           ; x-pos
- 1188 A:0d41  a9 28                              lda #40
- 1189 A:0d43  20 4e 11                           jsr sreg
-
- 1191 A:0d46  e8                                 inx                    ; y-pos
- 1192 A:0d47  a9 c8                              lda #200
- 1193 A:0d49  20 4e 11                           jsr sreg
-
- 1195 A:0d4c  e8                                 inx                    ; x/y high bits
- 1196 A:0d4d  a9 00                              lda #0
- 1197 A:0d4f  20 4e 11                           jsr sreg
-
- 1199 A:0d52  a2 50                              ldx #VCCY_SPRT_COL_0
- 1200 A:0d54  a9 05                              lda #5
- 1201 A:0d56  20 4e 11                           jsr sreg                ; fg colour
-
- 1203 A:0d59  a2 2e                              ldx #VCCY_SPRT_MCOL1
- 1204 A:0d5b  a9 03                              lda #3             ; mcol1
- 1205 A:0d5d  20 4e 11                           jsr sreg
- 1206 A:0d60  e8                                 inx 
- 1207 A:0d61  a9 09                              lda #9             ; mcol2
- 1208 A:0d63  20 4e 11                           jsr sreg
-
- 1210 A:0d66  a2 33                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
- 1211 A:0d68  a9 e7                              lda #1+2+4+32+64+128; enable, x+y-expand, over border, fine coords, alt palette
- 1212 A:0d6a  20 4e 11                           jsr sreg
-
- 1214 A:0d6d  a9 b9                              lda #<itab
- 1215 A:0d6f  a0 0d                              ldy #>itab
- 1216 A:0d71  20 65 10                           jsr addirq
-
- 1218 A:0d74  4c 60 12                           jmp wait
-
- 1220 A:0d77                           idemo     
- 1221 A:0d77  a5 09                              lda cnt2
- 1222 A:0d79  29 01                              and #$01
- 1223 A:0d7b  d0 33                              bne end
-
- 1225 A:0d7d  a2 30                              ldx #VCCY_SPRT_BASE_0+SPRT_XPOS
- 1226 A:0d7f  8e 80 e8                           stx VDC
- 1227 A:0d82  ee 81 e8                           inc VDC+1
- 1228 A:0d85  d0 18                              bne y
-
- 1230 A:0d87  a2 32                              ldx #VCCY_SPRT_BASE_0+SPRT_XYPOS
- 1231 A:0d89  8e 80 e8                           stx VDC
- 1232 A:0d8c  ad 81 e8                           lda VDC+1
- 1233 A:0d8f  18                                 clc 
- 1234 A:0d90  69 01                              adc #1
- 1235 A:0d92  29 33                              and #%00110011
- 1236 A:0d94  8d 81 e8                           sta VDC+1
-
- 1238 A:0d97  a2 50                              ldx #VCCY_SPRT_COL_0
- 1239 A:0d99  8e 80 e8                           stx VDC
- 1240 A:0d9c  ee 81 e8                           inc VDC+1
- 1241 A:0d9f                           y         
- 1242 A:0d9f                                    ; ldx #49
- 1243 A:0d9f                                    ; stx VDC
- 1244 A:0d9f                                    ; inc VDC+1
- 1245 A:0d9f                                    ; bne multi
-
- 1247 A:0d9f                                    ; ldx #80
- 1248 A:0d9f                                    ; stx VDC
- 1249 A:0d9f                                    ; inc VDC+1
- 1250 A:0d9f  a5 09                    multi     lda cnt2
- 1251 A:0da1  d0 0d                              bne end
- 1252 A:0da3  a2 33                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
- 1253 A:0da5  8e 80 e8                           stx VDC
- 1254 A:0da8  ad 81 e8                           lda VDC+1
- 1255 A:0dab  49 08                              eor #8             ; multicolour bit
- 1256 A:0dad  8d 81 e8                           sta VDC+1
- 1257 A:0db0                           end       
- 1258 A:0db0  a9 22                              lda #VCCY_BRDR_COL
- 1259 A:0db2  8d 80 e8                           sta VDC
- 1260 A:0db5  ee 81 e8                           inc VDC+1
- 1261 A:0db8  60                                 rts 
-
- 1263 A:0db9  76 0d                    itab      .word idemo-1
- 1264 A:0dbb  0d 02                              .word 525+OFFSET70
- 1265 A:0dbd  00 00                              .word 0
-
- 1267 A:0dbf  20 20 20 20 20 20 20 ... txt       .asc "           * SPRITES (SINGLE/MULTICOL,EXPAND,PRIO,ALT PALETTE)"
- 1268 A:0dfd  0d 00                              .asc CR,0
-
- 1270 A:0dff                           s_balloon 
- 1271 A:0dff  00 7f 00 01 ff c0 03 ...           .byt 0,127,0,1,255,192,3,255,224,3,231,224
- 1272 A:0e0b  07 d9 f0 07 df f0 07 ...           .byt 7,217,240,7,223,240,7,217,240,3,231,224
- 1273 A:0e17  03 ff e0 03 ff e0 02 ...           .byt 3,255,224,3,255,224,2,255,160,1,127,64
- 1274 A:0e23  01 3e 40 00 9c 80 00 ...           .byt 1,62,64,0,156,128,0,156,128,0,73,0,0,73,0
- 1275 A:0e32  00 3e 00 00 3e 00 00 ...           .byt 0,62,0,0,62,0,0,62,0,0,28,0
- 1276 A:0e3e                                     .) 
-
- 1278 A:0e3e                           sprite_pal 
- 1279 A:0e3e  00                                 .byt %00000000
- 1280 A:0e3f  49                                 .byt %01001001
- 1281 A:0e40  02                                 .byt %00000010
- 1282 A:0e41  4b                                 .byt %01001011
- 1283 A:0e42  08                                 .byt %00001000
- 1284 A:0e43  18                                 .byt %00011000
- 1285 A:0e44  09                                 .byt %00001001
- 1286 A:0e45  5b                                 .byt %01011011
-
- 1288 A:0e46  40                                 .byt %01000000
- 1289 A:0e47  c0                                 .byt %11000000
- 1290 A:0e48  41                                 .byt %01000001
- 1291 A:0e49  cb                                 .byt %11001011
- 1292 A:0e4a  48                                 .byt %01001000
- 1293 A:0e4b  d9                                 .byt %11011001
- 1294 A:0e4c  92                                 .byt %10010010
- 1295 A:0e4d  ff                                 .byt %11111111
-
- 1297 A:0e4e                                    ; ---------------------------------------------------------
- 1298 A:0e4e                                    ; palette demo
-
- 1300 A:0e4e                                     .( 
-
- 1302 A:0e4e                           demopalette 
- 1303 A:0e4e  a9 78                              lda #<txt
- 1304 A:0e50  a0 0e                              ldy #>txt
- 1305 A:0e52  20 4f 12                           jsr txtout
-
- 1307 A:0e55  a9 ae                              lda #<itab
- 1308 A:0e57  a0 0e                              ldy #>itab
- 1309 A:0e59  20 65 10                           jsr addirq
-
- 1311 A:0e5c  4c 60 12                           jmp wait
-
- 1313 A:0e5f                           idemo     
- 1314 A:0e5f  a5 09                              lda cnt2
- 1315 A:0e61  29 3f                              and #%00111111
- 1316 A:0e63  d0 0a                              bne end
-
- 1318 A:0e65  a5 09                              lda cnt2
- 1319 A:0e67  29 c0                              and #%11000000
- 1320 A:0e69  4a                                 lsr 
- 1321 A:0e6a  4a                                 lsr 
- 1322 A:0e6b  a8                                 tay 
-
- 1324 A:0e6c  20 f4 0e                           jsr set_palette
- 1325 A:0e6f                           end       
- 1326 A:0e6f  a9 22                              lda #VCCY_BRDR_COL
- 1327 A:0e71  8d 80 e8                           sta VDC
- 1328 A:0e74  ee 81 e8                           inc VDC+1
- 1329 A:0e77  60                                 rts 
-
- 1331 A:0e78  20 20 20 20 20 20 20 ... txt       .asc "           * DUAL PALETTE FOR 2*16 OUT OF 64 COLOURS"
- 1332 A:0eac  0d 00                              .asc CR,0
-
- 1334 A:0eae  5e 0e                    itab      .word idemo-1
- 1335 A:0eb0  10 02                              .word 528+OFFSET70
- 1336 A:0eb2  00 00                              .word 0
-
- 1339 A:0eb4  00 49 02 6f              pal0      .byt %00000000,%01001001,%00000010,%01101111
- 1340 A:0eb8  0c 7d 0d 7f                        .byt %00001100,%01111101,%00001101,%01111111
- 1341 A:0ebc  60 ed 61 ef                        .byt %01100000,%11101101,%01100001,%11101111
- 1342 A:0ec0  6c fd 92 ff                        .byt %01101100,%11111101,%10010010,%11111111
-
- 1344 A:0ec4  00 48 00 6c              pal1      .byt %00000000,%01001000,%00000000,%01101100
- 1345 A:0ec8  0c 7c 0c 7c                        .byt %00001100,%01111100,%00001100,%01111100
- 1346 A:0ecc  60 ec 60 ec                        .byt %01100000,%11101100,%01100000,%11101100
- 1347 A:0ed0  6c fc 90 fc                        .byt %01101100,%11111100,%10010000,%11111100
-
- 1349 A:0ed4  00 41 02 63              pal2      .byt %00000000,%01000001,%00000010,%01100011
- 1350 A:0ed8  00 61 01 63                        .byt %00000000,%01100001,%00000001,%01100011
- 1351 A:0edc  60 e1 61 e3                        .byt %01100000,%11100001,%01100001,%11100011
- 1352 A:0ee0  60 e1 82 e3                        .byt %01100000,%11100001,%10000010,%11100011
-
- 1354 A:0ee4  00 09 02 0f              pal3      .byt %00000000,%00001001,%00000010,%00001111
- 1355 A:0ee8  0c 1d 0d 1f                        .byt %00001100,%00011101,%00001101,%00011111
- 1356 A:0eec  00 0d 01 0f                        .byt %00000000,%00001101,%00000001,%00001111
- 1357 A:0ef0  0c 1d 12 1f                        .byt %00001100,%00011101,%00010010,%00011111
-
- 1359 A:0ef4                           set_palette 
- 1360 A:0ef4  a2 20                              ldx #VCCY_CTRL
- 1361 A:0ef6  8e 80 e8                           stx VDC
- 1362 A:0ef9  ad 81 e8                           lda VDC+1
- 1363 A:0efc  29 df                              and #$ff-VCCY_CTRL_PALSEL
- 1364 A:0efe  8d 81 e8                           sta VDC+1
- 1365 A:0f01  48                                 pha 
-
- 1367 A:0f02  a2 58                              ldx #VCCY_PAL_BASE
- 1368 A:0f04  8e 80 e8                           stx VDC
- 1369 A:0f07  a2 08                              ldx #8
- 1370 A:0f09  b9 b4 0e                 l1        lda pal0,y
- 1371 A:0f0c  8d 83 e8                           sta VDC+3          ; includes index increment
- 1372 A:0f0f  c8                                 iny 
- 1373 A:0f10  ca                                 dex 
- 1374 A:0f11  d0 f6                              bne l1
-
- 1376 A:0f13  a2 20                              ldx #VCCY_CTRL
- 1377 A:0f15  8e 80 e8                           stx VDC
- 1378 A:0f18  68                                 pla 
- 1379 A:0f19  48                                 pha 
- 1380 A:0f1a  09 20                              ora #VCCY_CTRL_PALSEL               ;%00100000
- 1381 A:0f1c  8d 81 e8                           sta VDC+1
-
- 1383 A:0f1f  a2 58                              ldx #VCCY_PAL_BASE
- 1384 A:0f21  8e 80 e8                           stx VDC
- 1385 A:0f24  a2 08                              ldx #8
- 1386 A:0f26  b9 b4 0e                 l2        lda pal0,y
- 1387 A:0f29  8d 83 e8                           sta VDC+3          ; includes index increment
- 1388 A:0f2c  c8                                 iny 
- 1389 A:0f2d  ca                                 dex 
- 1390 A:0f2e  d0 f6                              bne l2
-
- 1392 A:0f30  a2 20                              ldx #VCCY_CTRL
- 1393 A:0f32  8e 80 e8                           stx VDC
- 1394 A:0f35  68                                 pla 
- 1395 A:0f36  8d 81 e8                           sta VDC+1
- 1396 A:0f39  60                                 rts 
- 1397 A:0f3a                                     .) 
-
- 1399 A:0f3a                                    ; ---------------------------------------------------------
- 1400 A:0f3a                                    ; dynamic position demo
-
- 1402 A:0f3a                                     .( 
-
- 1404 A:0f3a                           demodynpos 
- 1405 A:0f3a  a9 c8                              lda #<txt
- 1406 A:0f3c  a0 0f                              ldy #>txt
- 1407 A:0f3e  20 4f 12                           jsr txtout
-
- 1409 A:0f41  a9 ee                              lda #<itab
- 1410 A:0f43  a0 0f                              ldy #>itab
- 1411 A:0f45  20 65 10                           jsr addirq
-
- 1413 A:0f48  4c 60 12                           jmp wait
-
- 1415 A:0f4b                           idemo     
- 1416 A:0f4b  a5 09                              lda cnt2
- 1417 A:0f4d  29 0f                              and #%00001111
- 1418 A:0f4f  d0 3a                              bne checkh
-
- 1420 A:0f51                                     .( 
- 1421 A:0f51  ad f5 0f                           lda vdir
- 1422 A:0f54  30 1a                              bmi vdown
- 1423 A:0f56  ee 01 12                           inc dynvoff
- 1424 A:0f59  d0 03                              bne n1
- 1425 A:0f5b  ee 02 12                           inc dynvoff+1
- 1426 A:0f5e  ad 01 12                 n1        lda dynvoff
- 1427 A:0f61  18                                 clc 
- 1428 A:0f62  69 1e                              adc #30
- 1429 A:0f64  c9 3d                              cmp #30+31
- 1430 A:0f66  90 23                              bcc vend
- 1431 A:0f68  ce 01 12                           dec dynvoff
- 1432 A:0f6b  6e f5 0f                           ror vdir
- 1433 A:0f6e  d0 1b                              bne vend
- 1434 A:0f70  ad 01 12                 vdown     lda dynvoff
- 1435 A:0f73  d0 03                              bne n2
- 1436 A:0f75  ce 02 12                           dec dynvoff+1
- 1437 A:0f78  ce 01 12                 n2        dec dynvoff
- 1438 A:0f7b  ad 01 12                           lda dynvoff
- 1439 A:0f7e  18                                 clc 
- 1440 A:0f7f  69 1e                              adc #30
- 1441 A:0f81  c9 0f                              cmp #30-15
- 1442 A:0f83  b0 06                              bcs vend
- 1443 A:0f85  ee 01 12                           inc dynvoff
- 1444 A:0f88  6e f5 0f                           ror vdir
- 1445 A:0f8b                           vend      .) 
-
- 1447 A:0f8b  a5 09                    checkh    lda cnt2
- 1448 A:0f8d  29 1f                              and #%00011111
- 1449 A:0f8f  d0 2e                              bne end
-
- 1451 A:0f91                                     .( 
- 1452 A:0f91  ad f4 0f                           lda hdir
- 1453 A:0f94  30 15                              bmi hdown
- 1454 A:0f96  ee 03 12                           inc dynhoff
- 1455 A:0f99  ad 03 12                           lda dynhoff
- 1456 A:0f9c  18                                 clc 
- 1457 A:0f9d  69 14                              adc #20             ; work aound signed compare
- 1458 A:0f9f  c9 1c                              cmp #20+8
- 1459 A:0fa1  90 1c                              bcc hend
- 1460 A:0fa3  ce 03 12                           dec dynhoff
- 1461 A:0fa6  6e f4 0f                           ror hdir
- 1462 A:0fa9  d0 14                              bne hend
-
- 1464 A:0fab  ce 03 12                 hdown     dec dynhoff
- 1465 A:0fae  ad 03 12                           lda dynhoff
- 1466 A:0fb1  18                                 clc 
- 1467 A:0fb2  69 14                              adc #20
- 1468 A:0fb4  c9 0d                              cmp #20-7
- 1469 A:0fb6  b0 07                              bcs hend
- 1470 A:0fb8  ee 03 12                           inc dynhoff
- 1471 A:0fbb  18                                 clc 
- 1472 A:0fbc  6e f4 0f                           ror hdir
- 1473 A:0fbf                           hend      .) 
-
- 1475 A:0fbf                           end       
- 1476 A:0fbf  a9 22                              lda #VCCY_BRDR_COL
- 1477 A:0fc1  8d 80 e8                           sta VDC
- 1478 A:0fc4  ee 81 e8                           inc VDC+1
- 1479 A:0fc7  60                                 rts 
-
- 1481 A:0fc8  20 20 20 20 20 20 20 ... txt       .asc "           * DYNAMIC SCREEN POSITION"
- 1482 A:0fec  0d 00                              .asc CR,0
-
- 1484 A:0fee  4a 0f                    itab      .word idemo-1
- 1485 A:0ff0  12 02                              .word 530+OFFSET70
- 1486 A:0ff2  00 00                              .word 0
-
- 1488 A:0ff4  00                       hdir      .byt 0
- 1489 A:0ff5  00                       vdir      .byt 0
- 1490 A:0ff6                                     .) 
-
- 1492 A:0ff6                                    ; ---------------------------------------------------------
- 1493 A:0ff6                                    ; irq chain
-
- 1495 A:0ff6  00 00                    last      .word 0
- 1496 A:0ff8  00 00                    start     .word 0
- 1497 A:0ffa  00 00                    chain     .word 0
-
- 1499 A:0ffc                           doirq     .( 
- 1500 A:0ffc  a2 24                              ldx #VCCY_IRQ_STAT
- 1501 A:0ffe  a9 7f                              lda #127             ; clear all Viccy interrupts
- 1502 A:1000  20 4e 11                           jsr sreg
-
- 1504 A:1003  ad fa 0f                           lda chain
- 1505 A:1006  85 04                              sta p2
- 1506 A:1008  ad fb 0f                           lda chain+1
- 1507 A:100b  85 05                              sta p2+1
- 1508 A:100d  20 5b 10                           jsr run
-
- 1510 A:1010  a0 04                              ldy #4
- 1511 A:1012  b1 04                              lda (p2),y
- 1512 A:1014  aa                                 tax 
- 1513 A:1015  c8                                 iny 
- 1514 A:1016  b1 04                              lda (p2),y
- 1515 A:1018  d0 04                              bne set
- 1516 A:101a  e0 00                              cpx #0
- 1517 A:101c  f0 0c                              beq end
- 1518 A:101e  8d fb 0f                 set       sta chain+1
- 1519 A:1021  85 05                              sta p2+1
- 1520 A:1023  8e fa 0f                           stx chain
- 1521 A:1026  86 04                              stx p2
- 1522 A:1028  d0 10                              bne next
- 1523 A:102a  ad f8 0f                 end       lda start
- 1524 A:102d  8d fa 0f                           sta chain
- 1525 A:1030  85 04                              sta p2
- 1526 A:1032  ad f9 0f                           lda start+1
- 1527 A:1035  8d fb 0f                           sta chain+1
- 1528 A:1038  85 05                              sta p2+1
-
- 1530 A:103a                                    ; ldx #VCCY_BRDR_COL
- 1531 A:103a                                    ; lda #0
- 1532 A:103a                                    ; jsr sreg
- 1533 A:103a                           next      
-
- 1535 A:103a  a0 02                              ldy #2
- 1536 A:103c  b1 04                              lda (p2),y
- 1537 A:103e  18                                 clc 
- 1538 A:103f  6d 01 12                           adc dynvoff
- 1539 A:1042  08                                 php 
- 1540 A:1043  a2 1e                              ldx #VCCY_RLINE_L
- 1541 A:1045  20 4e 11                           jsr sreg
- 1542 A:1048  c8                                 iny 
- 1543 A:1049  e8                                 inx 
- 1544 A:104a  b1 04                              lda (p2),y
- 1545 A:104c  28                                 plp 
- 1546 A:104d  6d 02 12                           adc dynvoff+1
- 1547 A:1050  20 4e 11                           jsr sreg
-
- 1549 A:1053  a2 23                              ldx #VCCY_IRQ_CTRL
- 1550 A:1055  a9 01                              lda #1
- 1551 A:1057  20 4e 11                           jsr sreg                ; re-enable raster irq
-
- 1553 A:105a  60                                 rts 
-
- 1555 A:105b                           run       
- 1556 A:105b  a0 01                              ldy #1
- 1557 A:105d  b1 04                              lda (p2),y
- 1558 A:105f  48                                 pha 
- 1559 A:1060  88                                 dey 
- 1560 A:1061  b1 04                              lda (p2),y
- 1561 A:1063  48                                 pha 
- 1562 A:1064  60                                 rts 
- 1563 A:1065                                     .) 
-
- 1565 A:1065                           addirq    .( 
- 1566 A:1065  78                                 sei 
- 1567 A:1066  ae f6 0f                           ldx last
- 1568 A:1069  86 02                              stx p1
- 1569 A:106b  ae f7 0f                           ldx last+1
- 1570 A:106e  86 03                              stx p1+1
- 1571 A:1070  8d f6 0f                           sta last
- 1572 A:1073  8c f7 0f                           sty last+1
- 1573 A:1076  a0 04                              ldy #4
- 1574 A:1078  91 02                              sta (p1),y
- 1575 A:107a  c8                                 iny 
- 1576 A:107b  ad f7 0f                           lda last+1
- 1577 A:107e  91 02                              sta (p1),y
- 1578 A:1080  58                                 cli 
- 1579 A:1081  60                                 rts 
- 1580 A:1082                                     .) 
-
- 1582 A:1082                           insirq    .( 
- 1583 A:1082  78                                 sei 
- 1584 A:1083  85 06                              sta tmp
- 1585 A:1085  84 07                              sty tmp+1
-
- 1587 A:1087  ae f8 0f                           ldx start
- 1588 A:108a  86 02                              stx p1
- 1589 A:108c  ae f9 0f                           ldx start+1
- 1590 A:108f  86 03                              stx p1+1
-
- 1592 A:1091  a0 05                              ldy #5
- 1593 A:1093  b1 02                              lda (p1),y
- 1594 A:1095  91 06                              sta (tmp),y
- 1595 A:1097  88                                 dey 
- 1596 A:1098  b1 02                              lda (p1),y
- 1597 A:109a  91 06                              sta (tmp),y
-
- 1599 A:109c  a5 06                              lda tmp
- 1600 A:109e  91 02                              sta (p1),y
- 1601 A:10a0  c8                                 iny 
- 1602 A:10a1  a5 07                              lda tmp+1
- 1603 A:10a3  91 02                              sta (p1),y
-
- 1605 A:10a5  58                                 cli 
- 1606 A:10a6  60                                 rts 
- 1607 A:10a7                                     .) 
-
- 1609 A:10a7                           resetchain .( 
- 1610 A:10a7  ad f8 0f                           lda start
- 1611 A:10aa  85 02                              sta p1
- 1612 A:10ac  ad f9 0f                           lda start+1
- 1613 A:10af  85 03                              sta p1+1
- 1614 A:10b1  a0 04                    next      ldy #4
- 1615 A:10b3  b1 02                              lda (p1),y
- 1616 A:10b5  48                                 pha 
- 1617 A:10b6  c8                                 iny 
- 1618 A:10b7  b1 02                              lda (p1),y
- 1619 A:10b9  aa                                 tax 
- 1620 A:10ba  a9 00                              lda #0
- 1621 A:10bc  91 02                              sta (p1),y
- 1622 A:10be  88                                 dey 
- 1623 A:10bf  91 02                              sta (p1),y
- 1624 A:10c1  86 03                              stx p1+1
- 1625 A:10c3  68                                 pla 
- 1626 A:10c4  85 02                              sta p1
- 1627 A:10c6  05 03                              ora p1+1
- 1628 A:10c8  d0 e7                              bne next
- 1629 A:10ca  60                                 rts 
- 1630 A:10cb                                     .) 
-
- 1632 A:10cb                           stopirq   .( 
- 1633 A:10cb  a2 23                              ldx #VCCY_IRQ_CTRL
- 1634 A:10cd  a9 00                              lda #0
- 1635 A:10cf  4c 4e 11                           jmp sreg
- 1636 A:10d2                                     .) 
-
- 1638 A:10d2                           inichain  .( 
- 1639 A:10d2  a9 ff                              lda #<itab
- 1640 A:10d4  8d fa 0f                           sta chain
- 1641 A:10d7  8d f8 0f                           sta start
- 1642 A:10da  8d f6 0f                           sta last
- 1643 A:10dd  a9 10                              lda #>itab
- 1644 A:10df  8d fb 0f                           sta chain+1
- 1645 A:10e2  8d f9 0f                           sta start+1
- 1646 A:10e5  8d f7 0f                           sta last+1
-
- 1648 A:10e8  ad 01 11                           lda itab+2
- 1649 A:10eb  a2 1e                              ldx #VCCY_RLINE_L
- 1650 A:10ed  20 4e 11                           jsr sreg
- 1651 A:10f0  ad 02 11                           lda itab+3
- 1652 A:10f3  e8                                 inx 
- 1653 A:10f4  20 4e 11                           jsr sreg
-
- 1655 A:10f7  a2 23                              ldx #VCCY_IRQ_CTRL
- 1656 A:10f9  a9 01                              lda #1             ; enable raster irq
- 1657 A:10fb  20 4e 11                           jsr sreg
- 1658 A:10fe  60                                 rts 
-
- 1660 A:10ff  04 11                    itab      .word resetscr-1
- 1661 A:1101  1c 02                              .word 540+OFFSET70
- 1662 A:1103  00 00                              .word 0
-
- 1664 A:1105                           resetscr  
- 1665 A:1105  20 93 11                           jsr setviccy
- 1666 A:1108  60                                 rts 
- 1667 A:1109                                     .) 
-
- 1669 A:1109                                    ;setr39 .(
- 1670 A:1109                                    ; sta tmp
- 1671 A:1109                                    ; ldx #VCCY_CTRL
- 1672 A:1109                                    ; stx VDC
- 1673 A:1109                                    ; lda VDC+1
- 1674 A:1109                                    ; and #%11111100
- 1675 A:1109                                    ; ora tmp
- 1676 A:1109                                    ; sta VDC+1
- 1677 A:1109                                    ; rts
- 1678 A:1109                                    ; .)
-
- 1681 A:1109                                    ; ---------------------------------------------------------
-
- 1683 A:1109  00 00                    irqsave   .word 0
-
- 1685 A:110b                           newirq    .( 
- 1686 A:110b  a9 24                              lda #VCCY_IRQ_STAT
- 1687 A:110d  8d 80 e8                           sta VDC
- 1688 A:1110  ad 81 e8                           lda VDC+1          ; irq status
- 1689 A:1113  10 06                              bpl noloop
- 1690 A:1115  20 fc 0f                           jsr doirq
- 1691 A:1118  6c 09 11                 retirq    jmp (irqsave)
- 1692 A:111b                           noloop    
- 1693 A:111b  e6 09                              inc cnt2
- 1694 A:111d  d0 02                              bne e
- 1695 A:111f  e6 08                              inc cnt
- 1696 A:1121  4c 18 11                 e         jmp retirq
- 1697 A:1124                                     .) 
-
- 1699 A:1124                           iniirq    .( 
- 1700 A:1124  a5 90                              lda irqvec
- 1701 A:1126  8d 09 11                           sta irqsave
- 1702 A:1129  a5 91                              lda irqvec+1
- 1703 A:112b  8d 0a 11                           sta irqsave+1
-
- 1705 A:112e  a9 00                              lda #0
- 1706 A:1130  85 08                              sta cnt
- 1707 A:1132  85 09                              sta cnt2
-
- 1709 A:1134  08                                 php 
- 1710 A:1135  78                                 sei 
- 1711 A:1136  a9 0b                              lda #<newirq
- 1712 A:1138  85 90                              sta irqvec
- 1713 A:113a  a9 11                              lda #>newirq
- 1714 A:113c  85 91                              sta irqvec+1
- 1715 A:113e  28                                 plp 
- 1716 A:113f  60                                 rts 
- 1717 A:1140                                     .) 
-
- 1719 A:1140                           freirq    .( 
- 1720 A:1140  08                                 php 
- 1721 A:1141  78                                 sei 
- 1722 A:1142  ad 09 11                           lda irqsave
- 1723 A:1145  85 90                              sta irqvec
- 1724 A:1147  ad 0a 11                           lda irqsave+1
- 1725 A:114a  85 91                              sta irqvec+1
- 1726 A:114c  28                                 plp 
- 1727 A:114d  60                                 rts 
- 1728 A:114e                                     .) 
-
- 1730 A:114e                                    ; ---------------------------------------------------------
-
- 1732 A:114e                           sreg      .( 
- 1733 A:114e  8e 80 e8                           stx VDC
- 1734 A:1151  8d 81 e8                           sta VDC+1
- 1735 A:1154  60                                 rts 
- 1736 A:1155                                     .) 
-
- 1738 A:1155                           clrviccy  .( 
- 1739 A:1155  a9 00                              lda #0
- 1740 A:1157  a2 33                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
- 1741 A:1159  20 4e 11                           jsr sreg
- 1742 A:115c  a2 37                              ldx #VCCY_SPRT_BASE_1+SPRT_CTRL
- 1743 A:115e  20 4e 11                           jsr sreg
- 1744 A:1161  a2 3b                              ldx #VCCY_SPRT_BASE_2+SPRT_CTRL
- 1745 A:1163  20 4e 11                           jsr sreg
- 1746 A:1166  a2 3f                              ldx #VCCY_SPRT_BASE_3+SPRT_CTRL
- 1747 A:1168  20 4e 11                           jsr sreg
- 1748 A:116b  a2 43                              ldx #VCCY_SPRT_BASE_4+SPRT_CTRL
- 1749 A:116d  20 4e 11                           jsr sreg
- 1750 A:1170  a2 47                              ldx #VCCY_SPRT_BASE_5+SPRT_CTRL
- 1751 A:1172  20 4e 11                           jsr sreg
- 1752 A:1175  a2 4b                              ldx #VCCY_SPRT_BASE_6+SPRT_CTRL
- 1753 A:1177  20 4e 11                           jsr sreg
- 1754 A:117a  a2 4f                              ldx #VCCY_SPRT_BASE_7+SPRT_CTRL
- 1755 A:117c  20 4e 11                           jsr sreg
-
- 1757 A:117f                           resetviccy 
- 1758 A:117f  a9 09                              lda #9
- 1759 A:1181  8d ec 11                           sta vdctab+VCCY_CHR_HDISP
- 1760 A:1184  a9 0f                              lda #15
- 1761 A:1186  8d ed 11                           sta vdctab+VCCY_CHR_VDISP
- 1762 A:1189  a9 09                              lda #9
- 1763 A:118b  8d fc 11                           sta vdctab+VCCY_HPOS
- 1764 A:118e  a9 00                              lda #0
- 1765 A:1190  8d ef 11                           sta vdctab+VCCY_HSCRL
-
- 1768 A:1193                           setviccy  
- 1769 A:1193  a9 03                              lda #SPEED
- 1770 A:1195  8d 03 e8                           sta SCTRL                ; 12 MHz CPU
- 1771 A:1198  a9 40                              lda #%01000000             ; 40 column, display enable, video win 4k
- 1772 A:119a  8d 00 e8                           sta VCTRL
- 1773 A:119d  a2 20                              ldx #VCCY_CTRL               ; r32
- 1774 A:119f  a9 10                              lda #VCCY_CTRL_DISPEN
- 1775 A:11a1  20 4e 11                           jsr sreg                ; disable uPET compat mode
- 1776 A:11a4  a2 08                              ldx #VCCY_MODE               ; r8
- 1777 A:11a6  a9 80                              lda #VCCY_MODE_80COL
- 1778 A:11a8  20 4e 11                           jsr sreg                ; 80 col mode via Viccy
- 1779 A:11ab  a2 28                              ldx #VCCY_ALT1               ; r46
- 1780 A:11ad  a9 00                              lda #0             ; disable any alt modes
- 1781 A:11af  20 4e 11                           jsr sreg
-
- 1783 A:11b2  a0 00                              ldy #0
- 1784 A:11b4  8c 80 e8                           sty VDC                ; register number
- 1785 A:11b7  b9 d6 11                 l0        lda vdctab,y
- 1786 A:11ba  c0 27                              cpy #VCCY_VPOS
- 1787 A:11bc  d0 07                              bne hoff
- 1788 A:11be  18                                 clc 
- 1789 A:11bf  6d 01 12                           adc dynvoff
- 1790 A:11c2  4c cd 11                           jmp nooff
- 1791 A:11c5  c0 26                    hoff      cpy #VCCY_HPOS
- 1792 A:11c7  d0 04                              bne nooff
- 1793 A:11c9  18                                 clc 
- 1794 A:11ca  6d 03 12                           adc dynhoff
- 1795 A:11cd  8d 83 e8                 nooff     sta VDC+3       ; register value w/ auto-inc of register number
- 1796 A:11d0  c8                       lx        iny 
- 1797 A:11d1  c0 2b                              cpy #43
- 1798 A:11d3  90 e2                              bcc l0
- 1799 A:11d5  60                                 rts 
-
- 1801 A:11d6  00                       vdctab    .byt 0           ; r0 ignored
- 1802 A:11d7  50                                 .byt 80              ; r1 number of chars per line displayed
- 1803 A:11d8  00 00 00 00                        .byt 0,0,0,0; r2-5 ignored
- 1804 A:11dc  19                                 .byt 25              ; r6 char rows displayed
- 1805 A:11dd  00                                 .byt 0              ; r7 ignored
- 1806 A:11de  80                                 .byt 128              ; r8: b7= 80 col mode; b1=interlace, b0=double
- 1807 A:11df  08                                 .byt 8              ; r9: rows per char (-1)
- 1808 A:11e0  20                                 .byt 32              ; r10: cursor start (b0-4, b6/5= mode, 00=solid, 01=off, 1x= blink)
- 1809 A:11e1  07                                 .byt 7              ; r11: cursor end line
- 1810 A:11e2  90                                 .byt >$9000             ; r12: start of vid memory high
- 1811 A:11e3  00                                 .byt <$9000             ; r13: start of vid memory low
- 1812 A:11e4  92                                 .byt >$9000+9*80+11; r14: cursor pos high
- 1813 A:11e5  db                                 .byt <$9000+9*80+11; r15: cursor pos low
- 1814 A:11e6  00 00 00 00                        .byt 0,0,0,0; r16-r19: ignored
- 1815 A:11ea  d0                                 .byt >$d000             ; r20: start of attribute memory high
- 1816 A:11eb  00                                 .byt <$d000             ; r21: start of attribute memory low
- 1817 A:11ec  09                                 .byt 9              ; r22: ignored
- 1818 A:11ed  0f                                 .byt 15              ; r23: character rows displayed
- 1819 A:11ee  00                                 .byt 0              ; r24: b0-3 scroll down, b4: up/low border ext, b5 blink rate, b6: reverse
- 1820 A:11ef  10                                 .byt 16              ; r25: b0-3 scroll right, b4: l/r border ext, b6: attrib enable, b7: bitmap mode
- 1821 A:11f0  10                                 .byt BGCOL+16          ; r26: b0-3: bg colour, b4-7: fg colour
- 1822 A:11f1  00                                 .byt 0              ; r27: address incr
- 1823 A:11f2  00                                 .byt >$00             ; r28: char set address high
- 1824 A:11f3  07                                 .byt 7              ; r29: underline scanline
- 1825 A:11f4  00 00                              .byt 0,0        ; r30/31: rasterline counter low/high
- 1826 A:11f6  14                                 .byt 4+16        ; r32 (was r39): b2: extended (cpet compat), b4: disp en, b7: upet compat
- 1827 A:11f7  0f                                 .byt $0f              ; r33 (was r40): b0-3: bg colour 1, b4-7: bg colour 2
- 1828 A:11f8  00                                 .byt BRDCOL                ; r34 (was r41): border colour (b0-3)
- 1829 A:11f9  00                                 .byt 0              ; r35 (was r42): irq control
- 1830 A:11fa  7f                                 .byt 127              ; r36 (was r43): irq status (clear all sources)
- 1831 A:11fb  00                                 .byt 0              ; r37: v/h sync status (VDC)
- 1832 A:11fc  09                                 .byt 9              ; r38 (was r44): horizontal position (chars)
- 1833 A:11fd  4f                                 .byt 79+OFFSET70          ; r39 (was r45): vertical position (rasterlines)
- 1834 A:11fe  00                                 .byt 0              ; r40 (was r46): alt match
- 1835 A:11ff  00                                 .byt 0              ; r41 (was r47): alt raster row
- 1836 A:1200  80                                 .byt $80              ; r42 sprite base address
- 1837 A:1201                                     .) 
-
- 1839 A:1201                                    ;dynvoff .word -15
- 1840 A:1201                                    ;dynvoff .word 30
- 1841 A:1201  00 00                    dynvoff   .word 0
- 1842 A:1203                                    ;dynhoff .byt <-7
- 1843 A:1203                                    ;dynhoff .byt 7
- 1844 A:1203  00                       dynhoff   .byt 0
-
- 1846 A:1204                           clrscr    .( 
- 1847 A:1204  a9 00                              lda #<$8000
- 1848 A:1206  85 02                              sta p1
- 1849 A:1208  85 0a                              sta scrp
- 1850 A:120a  85 0c                              sta scrc
- 1851 A:120c  a9 80                              lda #>$8000
- 1852 A:120e  85 03                              sta p1+1
- 1853 A:1210  85 0b                              sta scrp+1
- 1854 A:1212  a2 08                              ldx #8             ; number of pages
- 1855 A:1214  a9 20                              lda #32             ; screen space
- 1856 A:1216  a0 00                              ldy #0
- 1857 A:1218  91 02                    l0        sta (p1),y
- 1858 A:121a  c8                                 iny 
- 1859 A:121b  d0 fb                              bne l0
- 1860 A:121d  e6 03                              inc p1+1
- 1861 A:121f  ca                                 dex 
- 1862 A:1220  d0 f6                              bne l0
- 1863 A:1222  a2 08                              ldx #8
- 1864 A:1224  a9 05                              lda #FGCOL               ; light green
- 1865 A:1226  91 02                    l1        sta (p1),y
- 1866 A:1228  c8                                 iny 
- 1867 A:1229  d0 fb                              bne l1
- 1868 A:122b  e6 03                              inc p1+1
- 1869 A:122d  ca                                 dex 
- 1870 A:122e  d0 f6                              bne l1
- 1871 A:1230  60                                 rts 
- 1872 A:1231                                     .) 
-
- 1874 A:1231                           hexout    .( 
- 1875 A:1231  48                                 pha 
- 1876 A:1232  4a                                 lsr 
- 1877 A:1233  4a                                 lsr 
- 1878 A:1234  4a                                 lsr 
- 1879 A:1235  4a                                 lsr 
- 1880 A:1236  20 3c 12                           jsr digout
- 1881 A:1239  68                                 pla 
- 1882 A:123a  29 0f                              and #$0f
- 1883 A:123c  c9 0a                    digout    cmp #10          ; http:
- 1884 A:123e  90 02                              bcc d1
- 1885 A:1240  69 66                              adc #$66
- 1886 A:1242  49 30                    d1        eor #$30
- 1887 A:1244  4c 77 12                           jmp BSOUT
- 1888 A:1247                                     .) 
-
- 1890 A:1247  a9 0d                    crout     lda #13
- 1891 A:1249  2c                                 .byt $2c
- 1892 A:124a  a9 20                    spout     lda #$20
- 1893 A:124c  4c 77 12                           jmp BSOUT
-
- 1895 A:124f                           txtout    .( 
- 1896 A:124f  85 02                              sta p1
- 1897 A:1251  84 03                              sty p1+1
- 1898 A:1253  a0 00                              ldy #0
- 1899 A:1255  b1 02                    l0        lda (p1),y
- 1900 A:1257  f0 06                              beq end
- 1901 A:1259  20 77 12                           jsr BSOUT
- 1902 A:125c  c8                                 iny 
- 1903 A:125d  d0 f6                              bne l0
- 1904 A:125f  60                       end       rts 
- 1905 A:1260                                     .) 
-
- 1907 A:1260                           wait      .( 
- 1908 A:1260  a2 00                              ldx #0
- 1909 A:1262  a0 00                              ldy #0
- 1910 A:1264  ea                       l0        nop 
- 1911 A:1265  a9 32                              lda #50
- 1912 A:1267  38                       l1        sec 
- 1913 A:1268  e9 01                              sbc #1
- 1914 A:126a  d0 fb                              bne l1
- 1915 A:126c  ea                                 nop 
- 1916 A:126d  ea                                 nop 
- 1917 A:126e  ea                                 nop 
- 1918 A:126f  ea                                 nop 
- 1919 A:1270  88                                 dey 
- 1920 A:1271  d0 f1                              bne l0
- 1921 A:1273  ca                                 dex 
- 1922 A:1274  d0 ee                              bne l0
- 1923 A:1276  60                                 rts 
- 1924 A:1277                                     .) 
-
- 1926 A:1277                                    ; ------------------------------------------
- 1927 A:1277                                    ; simple BSOUT routine to not use kernal, as
- 1928 A:1277                                    ; kernal may still think it's 40 cols
- 1929 A:1277                           BSOUT     .( 
- 1930 A:1277  5a                                 phy 
- 1931 A:1278  da                                 phx 
- 1932 A:1279  c9 20                              cmp #32
- 1933 A:127b  90 0b                              bcc ctrl
- 1934 A:127d  a4 0c                              ldy scrc
- 1935 A:127f  29 3f                              and #%00111111
- 1936 A:1281  91 0a                              sta (scrp),y
- 1937 A:1283  e6 0c                              inc scrc
- 1938 A:1285  fa                       end       plx 
- 1939 A:1286  7a                                 ply 
- 1940 A:1287  60                                 rts 
- 1941 A:1288  48                       ctrl      pha 
- 1942 A:1289  c9 13                              cmp #HOME
- 1943 A:128b  f0 0b                              beq chome
- 1944 A:128d  c9 11                              cmp #CRSD
- 1945 A:128f  f0 17                              beq ccrsd
- 1946 A:1291  c9 0d                              cmp #CR
- 1947 A:1293  f0 0f                              beq ccr
- 1948 A:1295  68                       cend      pla 
- 1949 A:1296  80 ed                              bra end
-
- 1951 A:1298  a9 00                    chome     lda #<$8000
- 1952 A:129a  85 0a                              sta scrp
- 1953 A:129c  85 0c                              sta scrc
- 1954 A:129e  a9 80                              lda #>$8000
- 1955 A:12a0  85 0b                              sta scrp+1
- 1956 A:12a2  80 f1                              bra cend
-
- 1958 A:12a4  a9 00                    ccr       lda #0
- 1959 A:12a6  85 0c                              sta scrc
- 1960 A:12a8                                    ; fall through
- 1961 A:12a8  a5 0a                    ccrsd     lda scrp
- 1962 A:12aa  18                                 clc 
- 1963 A:12ab  69 50                              adc #80
- 1964 A:12ad  85 0a                              sta scrp
- 1965 A:12af  90 e4                              bcc cend
- 1966 A:12b1  e6 0b                              inc scrp+1
- 1967 A:12b3  d0 e0                              bne cend
- 1968 A:12b5                                     .) 
+ 1136 A:0ce8                                    ; enable access to palette
+ 1137 A:0ce8  a2 3f                              ldx #VCCY_REGWIN_SEL
+ 1138 A:0cea  a9 00                              lda #VCCY_REGWIN_PALETTE
+ 1139 A:0cec  20 fe 10                           jsr sreg
+
+ 1141 A:0cef                                    ; first half of palette
+ 1142 A:0cef  a9 50                              lda #VCCY_PAL_BASE_ALT
+ 1143 A:0cf1  8d 80 e8                           sta VDC
+ 1144 A:0cf4  a2 00                              ldx #0
+ 1145 A:0cf6  bd 18 0e                 l         lda sprite_pal,x
+ 1146 A:0cf9  8d 83 e8                           sta VDC+3
+ 1147 A:0cfc  e8                                 inx 
+ 1148 A:0cfd  e0 10                              cpx #16
+ 1149 A:0cff  90 f5                              bcc l
+ 1150 A:0d01                                     .) 
+
+ 1152 A:0d01                                    ; enable access to palette
+ 1153 A:0d01  a2 3f                              ldx #VCCY_REGWIN_SEL
+ 1154 A:0d03  a9 06                              lda #VCCY_REGWIN_SPRTCOLS
+ 1155 A:0d05  20 fe 10                           jsr sreg
+
+ 1157 A:0d08  a2 40                              ldx #VCCY_SPRT_COL_0
+ 1158 A:0d0a  a9 05                              lda #5
+ 1159 A:0d0c  20 fe 10                           jsr sreg                ; fg colour
+
+ 1161 A:0d0f                                    ; enable access to sprites
+ 1162 A:0d0f  a2 3f                              ldx #VCCY_REGWIN_SEL
+ 1163 A:0d11  a9 04                              lda #VCCY_REGWIN_SPRITES
+ 1164 A:0d13  20 fe 10                           jsr sreg
+
+ 1166 A:0d16  a2 40                              ldx #VCCY_SPRT_BASE_0+SPRT_XPOS           ; x-pos
+ 1167 A:0d18  a9 28                              lda #40
+ 1168 A:0d1a  20 fe 10                           jsr sreg
+
+ 1170 A:0d1d  e8                                 inx                    ; y-pos
+ 1171 A:0d1e  a9 c8                              lda #200
+ 1172 A:0d20  20 fe 10                           jsr sreg
+
+ 1174 A:0d23  e8                                 inx                    ; x/y high bits
+ 1175 A:0d24  a9 00                              lda #0
+ 1176 A:0d26  20 fe 10                           jsr sreg
+
+ 1178 A:0d29  a2 2e                              ldx #VCCY_SPRT_MCOL1
+ 1179 A:0d2b  a9 03                              lda #3             ; mcol1
+ 1180 A:0d2d  20 fe 10                           jsr sreg
+ 1181 A:0d30  e8                                 inx 
+ 1182 A:0d31  a9 09                              lda #9             ; mcol2
+ 1183 A:0d33  20 fe 10                           jsr sreg
+
+ 1185 A:0d36  a2 43                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
+ 1186 A:0d38  a9 e7                              lda #1+2+4+32+64+128; enable, x+y-expand, over border, fine coords, alt palette
+ 1187 A:0d3a  20 fe 10                           jsr sreg
+
+ 1189 A:0d3d  a9 93                              lda #<itab
+ 1190 A:0d3f  a0 0d                              ldy #>itab
+ 1191 A:0d41  20 15 10                           jsr addirq
+
+ 1193 A:0d44  4c 10 12                           jmp wait
+
+ 1195 A:0d47                           idemo     
+ 1196 A:0d47  a5 09                              lda cnt2
+ 1197 A:0d49  29 01                              and #$01
+ 1198 A:0d4b  d0 3d                              bne end
+
+ 1200 A:0d4d                                    ; enable access to sprites
+ 1201 A:0d4d  a2 3f                              ldx #VCCY_REGWIN_SEL
+ 1202 A:0d4f  8e 80 e8                           stx VDC
+ 1203 A:0d52  a9 04                              lda #VCCY_REGWIN_SPRITES
+ 1204 A:0d54  8d 81 e8                           sta VDC+1
+
+ 1206 A:0d57  a2 40                              ldx #VCCY_SPRT_BASE_0+SPRT_XPOS
+ 1207 A:0d59  8e 80 e8                           stx VDC
+ 1208 A:0d5c  ee 81 e8                           inc VDC+1
+ 1209 A:0d5f  d0 18                              bne y
+
+ 1211 A:0d61  a2 42                              ldx #VCCY_SPRT_BASE_0+SPRT_XYPOS
+ 1212 A:0d63  8e 80 e8                           stx VDC
+ 1213 A:0d66  ad 81 e8                           lda VDC+1
+ 1214 A:0d69  18                                 clc 
+ 1215 A:0d6a  69 01                              adc #1
+ 1216 A:0d6c  29 33                              and #%00110011
+ 1217 A:0d6e  8d 81 e8                           sta VDC+1
+
+ 1219 A:0d71  a2 40                              ldx #VCCY_SPRT_COL_0
+ 1220 A:0d73  8e 80 e8                           stx VDC
+ 1221 A:0d76  ee 81 e8                           inc VDC+1
+ 1222 A:0d79                           y         
+ 1223 A:0d79                                    ; ldx #49
+ 1224 A:0d79                                    ; stx VDC
+ 1225 A:0d79                                    ; inc VDC+1
+ 1226 A:0d79                                    ; bne multi
+
+ 1228 A:0d79                                    ; ldx #80
+ 1229 A:0d79                                    ; stx VDC
+ 1230 A:0d79                                    ; inc VDC+1
+ 1231 A:0d79  a5 09                    multi     lda cnt2
+ 1232 A:0d7b  d0 0d                              bne end
+ 1233 A:0d7d  a2 43                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
+ 1234 A:0d7f  8e 80 e8                           stx VDC
+ 1235 A:0d82  ad 81 e8                           lda VDC+1
+ 1236 A:0d85  49 08                              eor #8             ; multicolour bit
+ 1237 A:0d87  8d 81 e8                           sta VDC+1
+ 1238 A:0d8a                           end       
+ 1239 A:0d8a  a9 22                              lda #VCCY_BRDR_COL
+ 1240 A:0d8c  8d 80 e8                           sta VDC
+ 1241 A:0d8f  ee 81 e8                           inc VDC+1
+ 1242 A:0d92  60                                 rts 
+
+ 1244 A:0d93  46 0d                    itab      .word idemo-1
+ 1245 A:0d95  0d 02                              .word 525+OFFSET70
+ 1246 A:0d97  00 00                              .word 0
+
+ 1248 A:0d99  20 20 20 20 20 20 20 ... txt       .asc "           * SPRITES (SINGLE/MULTICOL,EXPAND,PRIO,ALT PALETTE)"
+ 1249 A:0dd7  0d 00                              .asc CR,0
+
+ 1251 A:0dd9                           s_balloon 
+ 1252 A:0dd9  00 7f 00 01 ff c0 03 ...           .byt 0,127,0,1,255,192,3,255,224,3,231,224
+ 1253 A:0de5  07 d9 f0 07 df f0 07 ...           .byt 7,217,240,7,223,240,7,217,240,3,231,224
+ 1254 A:0df1  03 ff e0 03 ff e0 02 ...           .byt 3,255,224,3,255,224,2,255,160,1,127,64
+ 1255 A:0dfd  01 3e 40 00 9c 80 00 ...           .byt 1,62,64,0,156,128,0,156,128,0,73,0,0,73,0
+ 1256 A:0e0c  00 3e 00 00 3e 00 00 ...           .byt 0,62,0,0,62,0,0,62,0,0,28,0
+ 1257 A:0e18                                     .) 
+
+ 1259 A:0e18                           sprite_pal 
+ 1260 A:0e18  00                                 .byt %00000000
+ 1261 A:0e19  49                                 .byt %01001001
+ 1262 A:0e1a  02                                 .byt %00000010
+ 1263 A:0e1b  4b                                 .byt %01001011
+ 1264 A:0e1c  08                                 .byt %00001000
+ 1265 A:0e1d  18                                 .byt %00011000
+ 1266 A:0e1e  09                                 .byt %00001001
+ 1267 A:0e1f  5b                                 .byt %01011011
+
+ 1269 A:0e20  40                                 .byt %01000000
+ 1270 A:0e21  c0                                 .byt %11000000
+ 1271 A:0e22  41                                 .byt %01000001
+ 1272 A:0e23  cb                                 .byt %11001011
+ 1273 A:0e24  48                                 .byt %01001000
+ 1274 A:0e25  d9                                 .byt %11011001
+ 1275 A:0e26  92                                 .byt %10010010
+ 1276 A:0e27  ff                                 .byt %11111111
+
+ 1278 A:0e28                                    ; ---------------------------------------------------------
+ 1279 A:0e28                                    ; palette demo
+
+ 1281 A:0e28                                     .( 
+
+ 1283 A:0e28                           demopalette 
+ 1284 A:0e28  a9 52                              lda #<txt
+ 1285 A:0e2a  a0 0e                              ldy #>txt
+ 1286 A:0e2c  20 ff 11                           jsr txtout
+
+ 1288 A:0e2f  a9 88                              lda #<itab
+ 1289 A:0e31  a0 0e                              ldy #>itab
+ 1290 A:0e33  20 15 10                           jsr addirq
+
+ 1292 A:0e36  4c 10 12                           jmp wait
+
+ 1294 A:0e39                           idemo     
+ 1295 A:0e39  a5 09                              lda cnt2
+ 1296 A:0e3b  29 3f                              and #%00111111
+ 1297 A:0e3d  d0 0a                              bne end
+
+ 1299 A:0e3f  a5 09                              lda cnt2
+ 1300 A:0e41  29 c0                              and #%11000000
+ 1301 A:0e43  4a                                 lsr 
+ 1302 A:0e44  4a                                 lsr 
+ 1303 A:0e45  a8                                 tay 
+
+ 1305 A:0e46  20 ce 0e                           jsr set_palette
+ 1306 A:0e49                           end       
+ 1307 A:0e49  a9 22                              lda #VCCY_BRDR_COL
+ 1308 A:0e4b  8d 80 e8                           sta VDC
+ 1309 A:0e4e  ee 81 e8                           inc VDC+1
+ 1310 A:0e51  60                                 rts 
+
+ 1312 A:0e52  20 20 20 20 20 20 20 ... txt       .asc "           * DUAL PALETTE FOR 2*16 OUT OF 64 COLOURS"
+ 1313 A:0e86  0d 00                              .asc CR,0
+
+ 1315 A:0e88  38 0e                    itab      .word idemo-1
+ 1316 A:0e8a  10 02                              .word 528+OFFSET70
+ 1317 A:0e8c  00 00                              .word 0
+
+ 1320 A:0e8e  00 49 02 6f              pal0      .byt %00000000,%01001001,%00000010,%01101111
+ 1321 A:0e92  0c 7d 0d 7f                        .byt %00001100,%01111101,%00001101,%01111111
+ 1322 A:0e96  60 ed 61 ef                        .byt %01100000,%11101101,%01100001,%11101111
+ 1323 A:0e9a  6c fd 92 ff                        .byt %01101100,%11111101,%10010010,%11111111
+
+ 1325 A:0e9e  00 48 00 6c              pal1      .byt %00000000,%01001000,%00000000,%01101100
+ 1326 A:0ea2  0c 7c 0c 7c                        .byt %00001100,%01111100,%00001100,%01111100
+ 1327 A:0ea6  60 ec 60 ec                        .byt %01100000,%11101100,%01100000,%11101100
+ 1328 A:0eaa  6c fc 90 fc                        .byt %01101100,%11111100,%10010000,%11111100
+
+ 1330 A:0eae  00 41 02 63              pal2      .byt %00000000,%01000001,%00000010,%01100011
+ 1331 A:0eb2  00 61 01 63                        .byt %00000000,%01100001,%00000001,%01100011
+ 1332 A:0eb6  60 e1 61 e3                        .byt %01100000,%11100001,%01100001,%11100011
+ 1333 A:0eba  60 e1 82 e3                        .byt %01100000,%11100001,%10000010,%11100011
+
+ 1335 A:0ebe  00 09 02 0f              pal3      .byt %00000000,%00001001,%00000010,%00001111
+ 1336 A:0ec2  0c 1d 0d 1f                        .byt %00001100,%00011101,%00001101,%00011111
+ 1337 A:0ec6  00 0d 01 0f                        .byt %00000000,%00001101,%00000001,%00001111
+ 1338 A:0eca  0c 1d 12 1f                        .byt %00001100,%00011101,%00010010,%00011111
+
+ 1340 A:0ece                           set_palette 
+ 1341 A:0ece  a2 3f                              ldx #VCCY_REGWIN_SEL
+ 1342 A:0ed0  8e 80 e8                           stx VDC
+ 1343 A:0ed3  a9 00                              lda #VCCY_REGWIN_PALETTE
+ 1344 A:0ed5  8d 81 e8                           sta VDC+1
+
+ 1346 A:0ed8  a2 40                              ldx #VCCY_PAL_BASE
+ 1347 A:0eda  8e 80 e8                           stx VDC
+ 1348 A:0edd  a2 10                              ldx #16
+ 1349 A:0edf  b9 8e 0e                 l1        lda pal0,y
+ 1350 A:0ee2  8d 83 e8                           sta VDC+3          ; includes index increment
+ 1351 A:0ee5  c8                                 iny 
+ 1352 A:0ee6  ca                                 dex 
+ 1353 A:0ee7  d0 f6                              bne l1
+
+ 1355 A:0ee9  60                                 rts 
+ 1356 A:0eea                                     .) 
+
+ 1358 A:0eea                                    ; ---------------------------------------------------------
+ 1359 A:0eea                                    ; dynamic position demo
+
+ 1361 A:0eea                                     .( 
+
+ 1363 A:0eea                           demodynpos 
+ 1364 A:0eea  a9 78                              lda #<txt
+ 1365 A:0eec  a0 0f                              ldy #>txt
+ 1366 A:0eee  20 ff 11                           jsr txtout
+
+ 1368 A:0ef1  a9 9e                              lda #<itab
+ 1369 A:0ef3  a0 0f                              ldy #>itab
+ 1370 A:0ef5  20 15 10                           jsr addirq
+
+ 1372 A:0ef8  4c 10 12                           jmp wait
+
+ 1374 A:0efb                           idemo     
+ 1375 A:0efb  a5 09                              lda cnt2
+ 1376 A:0efd  29 0f                              and #%00001111
+ 1377 A:0eff  d0 3a                              bne checkh
+
+ 1379 A:0f01                                     .( 
+ 1380 A:0f01  ad a5 0f                           lda vdir
+ 1381 A:0f04  30 1a                              bmi vdown
+ 1382 A:0f06  ee b1 11                           inc dynvoff
+ 1383 A:0f09  d0 03                              bne n1
+ 1384 A:0f0b  ee b2 11                           inc dynvoff+1
+ 1385 A:0f0e  ad b1 11                 n1        lda dynvoff
+ 1386 A:0f11  18                                 clc 
+ 1387 A:0f12  69 1e                              adc #30
+ 1388 A:0f14  c9 3d                              cmp #30+31
+ 1389 A:0f16  90 23                              bcc vend
+ 1390 A:0f18  ce b1 11                           dec dynvoff
+ 1391 A:0f1b  6e a5 0f                           ror vdir
+ 1392 A:0f1e  d0 1b                              bne vend
+ 1393 A:0f20  ad b1 11                 vdown     lda dynvoff
+ 1394 A:0f23  d0 03                              bne n2
+ 1395 A:0f25  ce b2 11                           dec dynvoff+1
+ 1396 A:0f28  ce b1 11                 n2        dec dynvoff
+ 1397 A:0f2b  ad b1 11                           lda dynvoff
+ 1398 A:0f2e  18                                 clc 
+ 1399 A:0f2f  69 1e                              adc #30
+ 1400 A:0f31  c9 0f                              cmp #30-15
+ 1401 A:0f33  b0 06                              bcs vend
+ 1402 A:0f35  ee b1 11                           inc dynvoff
+ 1403 A:0f38  6e a5 0f                           ror vdir
+ 1404 A:0f3b                           vend      .) 
+
+ 1406 A:0f3b  a5 09                    checkh    lda cnt2
+ 1407 A:0f3d  29 1f                              and #%00011111
+ 1408 A:0f3f  d0 2e                              bne end
+
+ 1410 A:0f41                                     .( 
+ 1411 A:0f41  ad a4 0f                           lda hdir
+ 1412 A:0f44  30 15                              bmi hdown
+ 1413 A:0f46  ee b3 11                           inc dynhoff
+ 1414 A:0f49  ad b3 11                           lda dynhoff
+ 1415 A:0f4c  18                                 clc 
+ 1416 A:0f4d  69 14                              adc #20             ; work aound signed compare
+ 1417 A:0f4f  c9 1c                              cmp #20+8
+ 1418 A:0f51  90 1c                              bcc hend
+ 1419 A:0f53  ce b3 11                           dec dynhoff
+ 1420 A:0f56  6e a4 0f                           ror hdir
+ 1421 A:0f59  d0 14                              bne hend
+
+ 1423 A:0f5b  ce b3 11                 hdown     dec dynhoff
+ 1424 A:0f5e  ad b3 11                           lda dynhoff
+ 1425 A:0f61  18                                 clc 
+ 1426 A:0f62  69 14                              adc #20
+ 1427 A:0f64  c9 0d                              cmp #20-7
+ 1428 A:0f66  b0 07                              bcs hend
+ 1429 A:0f68  ee b3 11                           inc dynhoff
+ 1430 A:0f6b  18                                 clc 
+ 1431 A:0f6c  6e a4 0f                           ror hdir
+ 1432 A:0f6f                           hend      .) 
+
+ 1434 A:0f6f                           end       
+ 1435 A:0f6f  a9 22                              lda #VCCY_BRDR_COL
+ 1436 A:0f71  8d 80 e8                           sta VDC
+ 1437 A:0f74  ee 81 e8                           inc VDC+1
+ 1438 A:0f77  60                                 rts 
+
+ 1440 A:0f78  20 20 20 20 20 20 20 ... txt       .asc "           * DYNAMIC SCREEN POSITION"
+ 1441 A:0f9c  0d 00                              .asc CR,0
+
+ 1443 A:0f9e  fa 0e                    itab      .word idemo-1
+ 1444 A:0fa0  12 02                              .word 530+OFFSET70
+ 1445 A:0fa2  00 00                              .word 0
+
+ 1447 A:0fa4  00                       hdir      .byt 0
+ 1448 A:0fa5  00                       vdir      .byt 0
+ 1449 A:0fa6                                     .) 
+
+ 1451 A:0fa6                                    ; ---------------------------------------------------------
+ 1452 A:0fa6                                    ; irq chain
+
+ 1454 A:0fa6  00 00                    last      .word 0
+ 1455 A:0fa8  00 00                    start     .word 0
+ 1456 A:0faa  00 00                    chain     .word 0
+
+ 1458 A:0fac                           doirq     .( 
+ 1459 A:0fac  a2 24                              ldx #VCCY_IRQ_STAT
+ 1460 A:0fae  a9 7f                              lda #127             ; clear all Viccy interrupts
+ 1461 A:0fb0  20 fe 10                           jsr sreg
+
+ 1463 A:0fb3  ad aa 0f                           lda chain
+ 1464 A:0fb6  85 04                              sta p2
+ 1465 A:0fb8  ad ab 0f                           lda chain+1
+ 1466 A:0fbb  85 05                              sta p2+1
+ 1467 A:0fbd  20 0b 10                           jsr run
+
+ 1469 A:0fc0  a0 04                              ldy #4
+ 1470 A:0fc2  b1 04                              lda (p2),y
+ 1471 A:0fc4  aa                                 tax 
+ 1472 A:0fc5  c8                                 iny 
+ 1473 A:0fc6  b1 04                              lda (p2),y
+ 1474 A:0fc8  d0 04                              bne set
+ 1475 A:0fca  e0 00                              cpx #0
+ 1476 A:0fcc  f0 0c                              beq end
+ 1477 A:0fce  8d ab 0f                 set       sta chain+1
+ 1478 A:0fd1  85 05                              sta p2+1
+ 1479 A:0fd3  8e aa 0f                           stx chain
+ 1480 A:0fd6  86 04                              stx p2
+ 1481 A:0fd8  d0 10                              bne next
+ 1482 A:0fda  ad a8 0f                 end       lda start
+ 1483 A:0fdd  8d aa 0f                           sta chain
+ 1484 A:0fe0  85 04                              sta p2
+ 1485 A:0fe2  ad a9 0f                           lda start+1
+ 1486 A:0fe5  8d ab 0f                           sta chain+1
+ 1487 A:0fe8  85 05                              sta p2+1
+
+ 1489 A:0fea                                    ; ldx #VCCY_BRDR_COL
+ 1490 A:0fea                                    ; lda #0
+ 1491 A:0fea                                    ; jsr sreg
+ 1492 A:0fea                           next      
+
+ 1494 A:0fea  a0 02                              ldy #2
+ 1495 A:0fec  b1 04                              lda (p2),y
+ 1496 A:0fee  18                                 clc 
+ 1497 A:0fef  6d b1 11                           adc dynvoff
+ 1498 A:0ff2  08                                 php 
+ 1499 A:0ff3  a2 1e                              ldx #VCCY_RLINE_L
+ 1500 A:0ff5  20 fe 10                           jsr sreg
+ 1501 A:0ff8  c8                                 iny 
+ 1502 A:0ff9  e8                                 inx 
+ 1503 A:0ffa  b1 04                              lda (p2),y
+ 1504 A:0ffc  28                                 plp 
+ 1505 A:0ffd  6d b2 11                           adc dynvoff+1
+ 1506 A:1000  20 fe 10                           jsr sreg
+
+ 1508 A:1003  a2 23                              ldx #VCCY_IRQ_CTRL
+ 1509 A:1005  a9 01                              lda #1
+ 1510 A:1007  20 fe 10                           jsr sreg                ; re-enable raster irq
+
+ 1512 A:100a  60                                 rts 
+
+ 1514 A:100b                           run       
+ 1515 A:100b  a0 01                              ldy #1
+ 1516 A:100d  b1 04                              lda (p2),y
+ 1517 A:100f  48                                 pha 
+ 1518 A:1010  88                                 dey 
+ 1519 A:1011  b1 04                              lda (p2),y
+ 1520 A:1013  48                                 pha 
+ 1521 A:1014  60                                 rts 
+ 1522 A:1015                                     .) 
+
+ 1524 A:1015                           addirq    .( 
+ 1525 A:1015  78                                 sei 
+ 1526 A:1016  ae a6 0f                           ldx last
+ 1527 A:1019  86 02                              stx p1
+ 1528 A:101b  ae a7 0f                           ldx last+1
+ 1529 A:101e  86 03                              stx p1+1
+ 1530 A:1020  8d a6 0f                           sta last
+ 1531 A:1023  8c a7 0f                           sty last+1
+ 1532 A:1026  a0 04                              ldy #4
+ 1533 A:1028  91 02                              sta (p1),y
+ 1534 A:102a  c8                                 iny 
+ 1535 A:102b  ad a7 0f                           lda last+1
+ 1536 A:102e  91 02                              sta (p1),y
+ 1537 A:1030  58                                 cli 
+ 1538 A:1031  60                                 rts 
+ 1539 A:1032                                     .) 
+
+ 1541 A:1032                           insirq    .( 
+ 1542 A:1032  78                                 sei 
+ 1543 A:1033  85 06                              sta tmp
+ 1544 A:1035  84 07                              sty tmp+1
+
+ 1546 A:1037  ae a8 0f                           ldx start
+ 1547 A:103a  86 02                              stx p1
+ 1548 A:103c  ae a9 0f                           ldx start+1
+ 1549 A:103f  86 03                              stx p1+1
+
+ 1551 A:1041  a0 05                              ldy #5
+ 1552 A:1043  b1 02                              lda (p1),y
+ 1553 A:1045  91 06                              sta (tmp),y
+ 1554 A:1047  88                                 dey 
+ 1555 A:1048  b1 02                              lda (p1),y
+ 1556 A:104a  91 06                              sta (tmp),y
+
+ 1558 A:104c  a5 06                              lda tmp
+ 1559 A:104e  91 02                              sta (p1),y
+ 1560 A:1050  c8                                 iny 
+ 1561 A:1051  a5 07                              lda tmp+1
+ 1562 A:1053  91 02                              sta (p1),y
+
+ 1564 A:1055  58                                 cli 
+ 1565 A:1056  60                                 rts 
+ 1566 A:1057                                     .) 
+
+ 1568 A:1057                           resetchain .( 
+ 1569 A:1057  ad a8 0f                           lda start
+ 1570 A:105a  85 02                              sta p1
+ 1571 A:105c  ad a9 0f                           lda start+1
+ 1572 A:105f  85 03                              sta p1+1
+ 1573 A:1061  a0 04                    next      ldy #4
+ 1574 A:1063  b1 02                              lda (p1),y
+ 1575 A:1065  48                                 pha 
+ 1576 A:1066  c8                                 iny 
+ 1577 A:1067  b1 02                              lda (p1),y
+ 1578 A:1069  aa                                 tax 
+ 1579 A:106a  a9 00                              lda #0
+ 1580 A:106c  91 02                              sta (p1),y
+ 1581 A:106e  88                                 dey 
+ 1582 A:106f  91 02                              sta (p1),y
+ 1583 A:1071  86 03                              stx p1+1
+ 1584 A:1073  68                                 pla 
+ 1585 A:1074  85 02                              sta p1
+ 1586 A:1076  05 03                              ora p1+1
+ 1587 A:1078  d0 e7                              bne next
+ 1588 A:107a  60                                 rts 
+ 1589 A:107b                                     .) 
+
+ 1591 A:107b                           stopirq   .( 
+ 1592 A:107b  a2 23                              ldx #VCCY_IRQ_CTRL
+ 1593 A:107d  a9 00                              lda #0
+ 1594 A:107f  4c fe 10                           jmp sreg
+ 1595 A:1082                                     .) 
+
+ 1597 A:1082                           inichain  .( 
+ 1598 A:1082  a9 af                              lda #<itab
+ 1599 A:1084  8d aa 0f                           sta chain
+ 1600 A:1087  8d a8 0f                           sta start
+ 1601 A:108a  8d a6 0f                           sta last
+ 1602 A:108d  a9 10                              lda #>itab
+ 1603 A:108f  8d ab 0f                           sta chain+1
+ 1604 A:1092  8d a9 0f                           sta start+1
+ 1605 A:1095  8d a7 0f                           sta last+1
+
+ 1607 A:1098  ad b1 10                           lda itab+2
+ 1608 A:109b  a2 1e                              ldx #VCCY_RLINE_L
+ 1609 A:109d  20 fe 10                           jsr sreg
+ 1610 A:10a0  ad b2 10                           lda itab+3
+ 1611 A:10a3  e8                                 inx 
+ 1612 A:10a4  20 fe 10                           jsr sreg
+
+ 1614 A:10a7  a2 23                              ldx #VCCY_IRQ_CTRL
+ 1615 A:10a9  a9 01                              lda #1             ; enable raster irq
+ 1616 A:10ab  20 fe 10                           jsr sreg
+ 1617 A:10ae  60                                 rts 
+
+ 1619 A:10af  b4 10                    itab      .word resetscr-1
+ 1620 A:10b1  1c 02                              .word 540+OFFSET70
+ 1621 A:10b3  00 00                              .word 0
+
+ 1623 A:10b5                           resetscr  
+ 1624 A:10b5  20 43 11                           jsr setviccy
+ 1625 A:10b8  60                                 rts 
+ 1626 A:10b9                                     .) 
+
+ 1628 A:10b9                                    ;setr39 .(
+ 1629 A:10b9                                    ; sta tmp
+ 1630 A:10b9                                    ; ldx #VCCY_CTRL
+ 1631 A:10b9                                    ; stx VDC
+ 1632 A:10b9                                    ; lda VDC+1
+ 1633 A:10b9                                    ; and #%11111100
+ 1634 A:10b9                                    ; ora tmp
+ 1635 A:10b9                                    ; sta VDC+1
+ 1636 A:10b9                                    ; rts
+ 1637 A:10b9                                    ; .)
+
+ 1640 A:10b9                                    ; ---------------------------------------------------------
+
+ 1642 A:10b9  00 00                    irqsave   .word 0
+
+ 1644 A:10bb                           newirq    .( 
+ 1645 A:10bb  a9 24                              lda #VCCY_IRQ_STAT
+ 1646 A:10bd  8d 80 e8                           sta VDC
+ 1647 A:10c0  ad 81 e8                           lda VDC+1          ; irq status
+ 1648 A:10c3  10 06                              bpl noloop
+ 1649 A:10c5  20 ac 0f                           jsr doirq
+ 1650 A:10c8  6c b9 10                 retirq    jmp (irqsave)
+ 1651 A:10cb                           noloop    
+ 1652 A:10cb  e6 09                              inc cnt2
+ 1653 A:10cd  d0 02                              bne e
+ 1654 A:10cf  e6 08                              inc cnt
+ 1655 A:10d1  4c c8 10                 e         jmp retirq
+ 1656 A:10d4                                     .) 
+
+ 1658 A:10d4                           iniirq    .( 
+ 1659 A:10d4  a5 90                              lda irqvec
+ 1660 A:10d6  8d b9 10                           sta irqsave
+ 1661 A:10d9  a5 91                              lda irqvec+1
+ 1662 A:10db  8d ba 10                           sta irqsave+1
+
+ 1664 A:10de  a9 00                              lda #0
+ 1665 A:10e0  85 08                              sta cnt
+ 1666 A:10e2  85 09                              sta cnt2
+
+ 1668 A:10e4  08                                 php 
+ 1669 A:10e5  78                                 sei 
+ 1670 A:10e6  a9 bb                              lda #<newirq
+ 1671 A:10e8  85 90                              sta irqvec
+ 1672 A:10ea  a9 10                              lda #>newirq
+ 1673 A:10ec  85 91                              sta irqvec+1
+ 1674 A:10ee  28                                 plp 
+ 1675 A:10ef  60                                 rts 
+ 1676 A:10f0                                     .) 
+
+ 1678 A:10f0                           freirq    .( 
+ 1679 A:10f0  08                                 php 
+ 1680 A:10f1  78                                 sei 
+ 1681 A:10f2  ad b9 10                           lda irqsave
+ 1682 A:10f5  85 90                              sta irqvec
+ 1683 A:10f7  ad ba 10                           lda irqsave+1
+ 1684 A:10fa  85 91                              sta irqvec+1
+ 1685 A:10fc  28                                 plp 
+ 1686 A:10fd  60                                 rts 
+ 1687 A:10fe                                     .) 
+
+ 1689 A:10fe                                    ; ---------------------------------------------------------
+
+ 1691 A:10fe                           sreg      .( 
+ 1692 A:10fe  8e 80 e8                           stx VDC
+ 1693 A:1101  8d 81 e8                           sta VDC+1
+ 1694 A:1104  60                                 rts 
+ 1695 A:1105                                     .) 
+
+ 1697 A:1105                           clrviccy  .( 
+ 1698 A:1105  a9 00                              lda #0
+ 1699 A:1107  a2 43                              ldx #VCCY_SPRT_BASE_0+SPRT_CTRL
+ 1700 A:1109  20 fe 10                           jsr sreg
+ 1701 A:110c  a2 47                              ldx #VCCY_SPRT_BASE_1+SPRT_CTRL
+ 1702 A:110e  20 fe 10                           jsr sreg
+ 1703 A:1111  a2 4b                              ldx #VCCY_SPRT_BASE_2+SPRT_CTRL
+ 1704 A:1113  20 fe 10                           jsr sreg
+ 1705 A:1116  a2 4f                              ldx #VCCY_SPRT_BASE_3+SPRT_CTRL
+ 1706 A:1118  20 fe 10                           jsr sreg
+ 1707 A:111b  a2 53                              ldx #VCCY_SPRT_BASE_4+SPRT_CTRL
+ 1708 A:111d  20 fe 10                           jsr sreg
+ 1709 A:1120  a2 57                              ldx #VCCY_SPRT_BASE_5+SPRT_CTRL
+ 1710 A:1122  20 fe 10                           jsr sreg
+ 1711 A:1125  a2 5b                              ldx #VCCY_SPRT_BASE_6+SPRT_CTRL
+ 1712 A:1127  20 fe 10                           jsr sreg
+ 1713 A:112a  a2 5f                              ldx #VCCY_SPRT_BASE_7+SPRT_CTRL
+ 1714 A:112c  20 fe 10                           jsr sreg
+
+ 1716 A:112f                           resetviccy 
+ 1717 A:112f  a9 09                              lda #9
+ 1718 A:1131  8d 9c 11                           sta vdctab+VCCY_CHR_HDISP
+ 1719 A:1134  a9 0f                              lda #15
+ 1720 A:1136  8d 9d 11                           sta vdctab+VCCY_CHR_VDISP
+ 1721 A:1139  a9 09                              lda #9
+ 1722 A:113b  8d ac 11                           sta vdctab+VCCY_HPOS
+ 1723 A:113e  a9 00                              lda #0
+ 1724 A:1140  8d 9f 11                           sta vdctab+VCCY_HSCRL
+
+ 1727 A:1143                           setviccy  
+ 1728 A:1143  a9 03                              lda #SPEED
+ 1729 A:1145  8d 03 e8                           sta SCTRL                ; 12 MHz CPU
+ 1730 A:1148  a9 40                              lda #%01000000             ; 40 column, display enable, video win 4k
+ 1731 A:114a  8d 00 e8                           sta VCTRL
+ 1732 A:114d  a2 20                              ldx #VCCY_CTRL               ; r32
+ 1733 A:114f  a9 10                              lda #VCCY_CTRL_DISPEN
+ 1734 A:1151  20 fe 10                           jsr sreg                ; disable uPET compat mode
+ 1735 A:1154  a2 08                              ldx #VCCY_MODE               ; r8
+ 1736 A:1156  a9 80                              lda #VCCY_MODE_80COL
+ 1737 A:1158  20 fe 10                           jsr sreg                ; 80 col mode via Viccy
+ 1738 A:115b  a2 28                              ldx #VCCY_ALT1               ; r46
+ 1739 A:115d  a9 00                              lda #0             ; disable any alt modes
+ 1740 A:115f  20 fe 10                           jsr sreg
+
+ 1742 A:1162  a0 00                              ldy #0
+ 1743 A:1164  8c 80 e8                           sty VDC                ; register number
+ 1744 A:1167  b9 86 11                 l0        lda vdctab,y
+ 1745 A:116a  c0 27                              cpy #VCCY_VPOS
+ 1746 A:116c  d0 07                              bne hoff
+ 1747 A:116e  18                                 clc 
+ 1748 A:116f  6d b1 11                           adc dynvoff
+ 1749 A:1172  4c 7d 11                           jmp nooff
+ 1750 A:1175  c0 26                    hoff      cpy #VCCY_HPOS
+ 1751 A:1177  d0 04                              bne nooff
+ 1752 A:1179  18                                 clc 
+ 1753 A:117a  6d b3 11                           adc dynhoff
+ 1754 A:117d  8d 83 e8                 nooff     sta VDC+3       ; register value w/ auto-inc of register number
+ 1755 A:1180  c8                       lx        iny 
+ 1756 A:1181  c0 2b                              cpy #43
+ 1757 A:1183  90 e2                              bcc l0
+ 1758 A:1185  60                                 rts 
+
+ 1760 A:1186  00                       vdctab    .byt 0           ; r0 ignored
+ 1761 A:1187  50                                 .byt 80              ; r1 number of chars per line displayed
+ 1762 A:1188  00 00 00 00                        .byt 0,0,0,0; r2-5 ignored
+ 1763 A:118c  19                                 .byt 25              ; r6 char rows displayed
+ 1764 A:118d  00                                 .byt 0              ; r7 ignored
+ 1765 A:118e  80                                 .byt 128              ; r8: b7= 80 col mode; b1=interlace, b0=double
+ 1766 A:118f  08                                 .byt 8              ; r9: rows per char (-1)
+ 1767 A:1190  20                                 .byt 32              ; r10: cursor start (b0-4, b6/5= mode, 00=solid, 01=off, 1x= blink)
+ 1768 A:1191  07                                 .byt 7              ; r11: cursor end line
+ 1769 A:1192  90                                 .byt >$9000             ; r12: start of vid memory high
+ 1770 A:1193  00                                 .byt <$9000             ; r13: start of vid memory low
+ 1771 A:1194  92                                 .byt >$9000+9*80+11; r14: cursor pos high
+ 1772 A:1195  db                                 .byt <$9000+9*80+11; r15: cursor pos low
+ 1773 A:1196  00 00 00 00                        .byt 0,0,0,0; r16-r19: ignored
+ 1774 A:119a  d0                                 .byt >$d000             ; r20: start of attribute memory high
+ 1775 A:119b  00                                 .byt <$d000             ; r21: start of attribute memory low
+ 1776 A:119c  09                                 .byt 9              ; r22: ignored
+ 1777 A:119d  0f                                 .byt 15              ; r23: character rows displayed
+ 1778 A:119e  00                                 .byt 0              ; r24: b0-3 scroll down, b4: up/low border ext, b5 blink rate, b6: reverse
+ 1779 A:119f  10                                 .byt 16              ; r25: b0-3 scroll right, b4: l/r border ext, b6: attrib enable, b7: bitmap mode
+ 1780 A:11a0  10                                 .byt BGCOL+16          ; r26: b0-3: bg colour, b4-7: fg colour
+ 1781 A:11a1  00                                 .byt 0              ; r27: address incr
+ 1782 A:11a2  00                                 .byt >$00             ; r28: char set address high
+ 1783 A:11a3  07                                 .byt 7              ; r29: underline scanline
+ 1784 A:11a4  00 00                              .byt 0,0        ; r30/31: rasterline counter low/high
+ 1785 A:11a6  14                                 .byt 4+16        ; r32 (was r39): b2: extended (cpet compat), b4: disp en, b7: upet compat
+ 1786 A:11a7  0f                                 .byt $0f              ; r33 (was r40): b0-3: bg colour 1, b4-7: bg colour 2
+ 1787 A:11a8  00                                 .byt BRDCOL                ; r34 (was r41): border colour (b0-3)
+ 1788 A:11a9  00                                 .byt 0              ; r35 (was r42): irq control
+ 1789 A:11aa  7f                                 .byt 127              ; r36 (was r43): irq status (clear all sources)
+ 1790 A:11ab  00                                 .byt 0              ; r37: v/h sync status (VDC)
+ 1791 A:11ac  09                                 .byt 9              ; r38 (was r44): horizontal position (chars)
+ 1792 A:11ad  4f                                 .byt 79+OFFSET70          ; r39 (was r45): vertical position (rasterlines)
+ 1793 A:11ae  00                                 .byt 0              ; r40 (was r46): alt match
+ 1794 A:11af  00                                 .byt 0              ; r41 (was r47): alt raster row
+ 1795 A:11b0  80                                 .byt $80              ; r42 sprite base address
+ 1796 A:11b1                                     .) 
+
+ 1798 A:11b1                                    ;dynvoff .word -15
+ 1799 A:11b1                                    ;dynvoff .word 30
+ 1800 A:11b1  00 00                    dynvoff   .word 0
+ 1801 A:11b3                                    ;dynhoff .byt <-7
+ 1802 A:11b3                                    ;dynhoff .byt 7
+ 1803 A:11b3  00                       dynhoff   .byt 0
+
+ 1805 A:11b4                           clrscr    .( 
+ 1806 A:11b4  a9 00                              lda #<$8000
+ 1807 A:11b6  85 02                              sta p1
+ 1808 A:11b8  85 0a                              sta scrp
+ 1809 A:11ba  85 0c                              sta scrc
+ 1810 A:11bc  a9 80                              lda #>$8000
+ 1811 A:11be  85 03                              sta p1+1
+ 1812 A:11c0  85 0b                              sta scrp+1
+ 1813 A:11c2  a2 08                              ldx #8             ; number of pages
+ 1814 A:11c4  a9 20                              lda #32             ; screen space
+ 1815 A:11c6  a0 00                              ldy #0
+ 1816 A:11c8  91 02                    l0        sta (p1),y
+ 1817 A:11ca  c8                                 iny 
+ 1818 A:11cb  d0 fb                              bne l0
+ 1819 A:11cd  e6 03                              inc p1+1
+ 1820 A:11cf  ca                                 dex 
+ 1821 A:11d0  d0 f6                              bne l0
+ 1822 A:11d2  a2 08                              ldx #8
+ 1823 A:11d4  a9 05                              lda #FGCOL               ; light green
+ 1824 A:11d6  91 02                    l1        sta (p1),y
+ 1825 A:11d8  c8                                 iny 
+ 1826 A:11d9  d0 fb                              bne l1
+ 1827 A:11db  e6 03                              inc p1+1
+ 1828 A:11dd  ca                                 dex 
+ 1829 A:11de  d0 f6                              bne l1
+ 1830 A:11e0  60                                 rts 
+ 1831 A:11e1                                     .) 
+
+ 1833 A:11e1                           hexout    .( 
+ 1834 A:11e1  48                                 pha 
+ 1835 A:11e2  4a                                 lsr 
+ 1836 A:11e3  4a                                 lsr 
+ 1837 A:11e4  4a                                 lsr 
+ 1838 A:11e5  4a                                 lsr 
+ 1839 A:11e6  20 ec 11                           jsr digout
+ 1840 A:11e9  68                                 pla 
+ 1841 A:11ea  29 0f                              and #$0f
+ 1842 A:11ec  c9 0a                    digout    cmp #10          ; http:
+ 1843 A:11ee  90 02                              bcc d1
+ 1844 A:11f0  69 66                              adc #$66
+ 1845 A:11f2  49 30                    d1        eor #$30
+ 1846 A:11f4  4c 27 12                           jmp BSOUT
+ 1847 A:11f7                                     .) 
+
+ 1849 A:11f7  a9 0d                    crout     lda #13
+ 1850 A:11f9  2c                                 .byt $2c
+ 1851 A:11fa  a9 20                    spout     lda #$20
+ 1852 A:11fc  4c 27 12                           jmp BSOUT
+
+ 1854 A:11ff                           txtout    .( 
+ 1855 A:11ff  85 02                              sta p1
+ 1856 A:1201  84 03                              sty p1+1
+ 1857 A:1203  a0 00                              ldy #0
+ 1858 A:1205  b1 02                    l0        lda (p1),y
+ 1859 A:1207  f0 06                              beq end
+ 1860 A:1209  20 27 12                           jsr BSOUT
+ 1861 A:120c  c8                                 iny 
+ 1862 A:120d  d0 f6                              bne l0
+ 1863 A:120f  60                       end       rts 
+ 1864 A:1210                                     .) 
+
+ 1866 A:1210                           wait      .( 
+ 1867 A:1210  a2 00                              ldx #0
+ 1868 A:1212  a0 00                              ldy #0
+ 1869 A:1214  ea                       l0        nop 
+ 1870 A:1215  a9 32                              lda #50
+ 1871 A:1217  38                       l1        sec 
+ 1872 A:1218  e9 01                              sbc #1
+ 1873 A:121a  d0 fb                              bne l1
+ 1874 A:121c  ea                                 nop 
+ 1875 A:121d  ea                                 nop 
+ 1876 A:121e  ea                                 nop 
+ 1877 A:121f  ea                                 nop 
+ 1878 A:1220  88                                 dey 
+ 1879 A:1221  d0 f1                              bne l0
+ 1880 A:1223  ca                                 dex 
+ 1881 A:1224  d0 ee                              bne l0
+ 1882 A:1226  60                                 rts 
+ 1883 A:1227                                     .) 
+
+ 1885 A:1227                                    ; ------------------------------------------
+ 1886 A:1227                                    ; simple BSOUT routine to not use kernal, as
+ 1887 A:1227                                    ; kernal may still think it's 40 cols
+ 1888 A:1227                           BSOUT     .( 
+ 1889 A:1227  5a                                 phy 
+ 1890 A:1228  da                                 phx 
+ 1891 A:1229  c9 20                              cmp #32
+ 1892 A:122b  90 0b                              bcc ctrl
+ 1893 A:122d  a4 0c                              ldy scrc
+ 1894 A:122f  29 3f                              and #%00111111
+ 1895 A:1231  91 0a                              sta (scrp),y
+ 1896 A:1233  e6 0c                              inc scrc
+ 1897 A:1235  fa                       end       plx 
+ 1898 A:1236  7a                                 ply 
+ 1899 A:1237  60                                 rts 
+ 1900 A:1238  48                       ctrl      pha 
+ 1901 A:1239  c9 13                              cmp #HOME
+ 1902 A:123b  f0 0b                              beq chome
+ 1903 A:123d  c9 11                              cmp #CRSD
+ 1904 A:123f  f0 17                              beq ccrsd
+ 1905 A:1241  c9 0d                              cmp #CR
+ 1906 A:1243  f0 0f                              beq ccr
+ 1907 A:1245  68                       cend      pla 
+ 1908 A:1246  80 ed                              bra end
+
+ 1910 A:1248  a9 00                    chome     lda #<$8000
+ 1911 A:124a  85 0a                              sta scrp
+ 1912 A:124c  85 0c                              sta scrc
+ 1913 A:124e  a9 80                              lda #>$8000
+ 1914 A:1250  85 0b                              sta scrp+1
+ 1915 A:1252  80 f1                              bra cend
+
+ 1917 A:1254  a9 00                    ccr       lda #0
+ 1918 A:1256  85 0c                              sta scrc
+ 1919 A:1258                                    ; fall through
+ 1920 A:1258  a5 0a                    ccrsd     lda scrp
+ 1921 A:125a  18                                 clc 
+ 1922 A:125b  69 50                              adc #80
+ 1923 A:125d  85 0a                              sta scrp
+ 1924 A:125f  90 e4                              bcc cend
+ 1925 A:1261  e6 0b                              inc scrp+1
+ 1926 A:1263  d0 e0                              bne cend
+ 1927 A:1265                                     .) 

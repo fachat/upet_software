@@ -1133,56 +1133,35 @@ l	lda s_balloon,x
 
 	; alternate palette for the sprite
 	.(
-	; enable access to alternate palette
-	ldx #VCCY_ALT1
-	lda #1
+	; enable access to palette
+	ldx #VCCY_REGWIN_SEL
+	lda #VCCY_REGWIN_PALETTE
 	jsr sreg
 
-	; access first half of the palette
-	ldx #VCCY_CTRL
-	stx VDC
-	lda VDC+1
-	and #%11011111
-	sta VDC+1
-
 	; first half of palette
-	lda #VCCY_PAL_BASE
+	lda #VCCY_PAL_BASE_ALT
 	sta VDC
 	ldx #0
 l	lda sprite_pal,x
 	sta VDC+3
 	inx
-	cpx #8
-	bcc l
-
-	; access second half of the palette
-	lda #VCCY_CTRL
-	sta VDC
-	lda VDC+1
-	ora #%00100000
-	sta VDC+1
-
-	; second half of palette
-	lda #VCCY_PAL_BASE
-	sta VDC
-l2	lda sprite_pal,x
-	sta VDC+3
-	inx
 	cpx #16
-	bcc l2
-
-	; access first half of the palette again
-	lda #VCCY_CTRL
-	sta VDC
-	lda VDC+1
-	and #%11011111
-	sta VDC+1
-
-	; restore normal registers
-	ldx #VCCY_ALT1
-	lda #0
-	jsr sreg
+	bcc l
 	.)
+
+	; enable access to palette
+	ldx #VCCY_REGWIN_SEL
+	lda #VCCY_REGWIN_SPRTCOLS
+	jsr sreg
+
+	ldx #VCCY_SPRT_COL_0
+	lda #5
+	jsr sreg	; fg colour
+
+	; enable access to sprites
+	ldx #VCCY_REGWIN_SEL
+	lda #VCCY_REGWIN_SPRITES
+	jsr sreg
 
 	ldx #VCCY_SPRT_BASE_0 + SPRT_XPOS		; x-pos
 	lda #40
@@ -1195,10 +1174,6 @@ l2	lda sprite_pal,x
 	inx	; x/y high bits
 	lda #0
 	jsr sreg
-
-	ldx #VCCY_SPRT_COL_0
-	lda #5
-	jsr sreg	; fg colour
 
 	ldx #VCCY_SPRT_MCOL1
 	lda #3		; mcol1
@@ -1221,6 +1196,12 @@ idemo
 	lda cnt2
 	and #$01
 	bne end
+
+	; enable access to sprites
+	ldx #VCCY_REGWIN_SEL
+	stx VDC
+	lda #VCCY_REGWIN_SPRITES
+	STA VDC+1
 
 	ldx #VCCY_SPRT_BASE_0 + SPRT_XPOS
 	stx VDC
@@ -1357,42 +1338,20 @@ pal3	.byt %00000000, %00001001, %00000010, %00001111
 	.byt %00001100, %00011101, %00010010, %00011111
 
 &set_palette 
-	ldx #VCCY_CTRL
+	ldx #VCCY_REGWIN_SEL
 	stx VDC
-	lda VDC+1
-	and #$ff-VCCY_CTRL_PALSEL
+	lda #VCCY_REGWIN_PALETTE
 	sta VDC+1
-	pha
 
 	ldx #VCCY_PAL_BASE
 	stx VDC
-	ldx #8
+	ldx #16
 l1	lda pal0,y
 	sta VDC+3	; includes index increment
 	iny
 	dex
 	bne l1
 
-	ldx #VCCY_CTRL
-	stx VDC	
-	pla
-	pha
-	ora #VCCY_CTRL_PALSEL	;%00100000
-	sta VDC+1
-
-	ldx #VCCY_PAL_BASE
-	stx VDC
-	ldx #8
-l2	lda pal0,y
-	sta VDC+3	; includes index increment
-	iny
-	dex
-	bne l2
-
-	ldx #VCCY_CTRL
-	stx VDC	
-	pla
-	sta VDC+1
 	rts
 	.)
 
