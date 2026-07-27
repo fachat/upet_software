@@ -86,6 +86,13 @@ endloop
 	jsr wait
 ;x jmp x
 	jsr stopirq
+#if 0
+jsr freirq
+jsr resetviccy
+ldy #0
+jsr set_palette
+rts
+#endif
 	sei
 	jsr resetchain
 	jsr setviccy
@@ -1314,46 +1321,7 @@ idemo
 	lsr
 	tay
 
-	ldx #VCCY_CTRL
-	stx VDC
-	lda VDC+1
-	;and #%11011111
-	and #$ff-VCCY_CTRL_PALSEL
-	sta VDC+1
-	pha
-
-#if 1
-	ldx #VCCY_PAL_BASE
-	stx VDC
-	ldx #8
-l1	lda pal0,y
-	sta VDC+3	; includes index increment
-	iny
-	dex
-	bne l1
-#endif
-	ldx #VCCY_CTRL
-	stx VDC	
-	pla
-	pha
-	ora #VCCY_CTRL_PALSEL	;%00100000
-	sta VDC+1
-
-#if 1
-	ldx #VCCY_PAL_BASE
-	stx VDC
-	ldx #8
-l2	lda pal0,y
-	sta VDC+3	; includes index increment
-	iny
-	dex
-	bne l2
-#endif
-	ldx #VCCY_CTRL
-	stx VDC	
-	pla
-	sta VDC+1
-
+	jsr set_palette
 end
 	lda #VCCY_BRDR_COL
 	sta VDC
@@ -1388,6 +1356,44 @@ pal3	.byt %00000000, %00001001, %00000010, %00001111
 	.byt %00000000, %00001101, %00000001, %00001111
 	.byt %00001100, %00011101, %00010010, %00011111
 
+&set_palette 
+	ldx #VCCY_CTRL
+	stx VDC
+	lda VDC+1
+	and #$ff-VCCY_CTRL_PALSEL
+	sta VDC+1
+	pha
+
+	ldx #VCCY_PAL_BASE
+	stx VDC
+	ldx #8
+l1	lda pal0,y
+	sta VDC+3	; includes index increment
+	iny
+	dex
+	bne l1
+
+	ldx #VCCY_CTRL
+	stx VDC	
+	pla
+	pha
+	ora #VCCY_CTRL_PALSEL	;%00100000
+	sta VDC+1
+
+	ldx #VCCY_PAL_BASE
+	stx VDC
+	ldx #8
+l2	lda pal0,y
+	sta VDC+3	; includes index increment
+	iny
+	dex
+	bne l2
+
+	ldx #VCCY_CTRL
+	stx VDC	
+	pla
+	sta VDC+1
+	rts
 	.)
 
 ; ---------------------------------------------------------
@@ -1730,11 +1736,6 @@ sreg	.(
 	.)
 
 clrviccy .(
-	lda #9
-	sta vdctab+VCCY_CHR_HDISP
-	lda #15
-	sta vdctab+VCCY_CHR_VDISP
-
 	lda #0
 	ldx #VCCY_SPRT_BASE_0 + SPRT_CTRL
 	jsr sreg
@@ -1752,6 +1753,17 @@ clrviccy .(
 	jsr sreg
 	ldx #VCCY_SPRT_BASE_7 + SPRT_CTRL
 	jsr sreg
+
+&resetviccy
+	lda #9
+	sta vdctab+VCCY_CHR_HDISP
+	lda #15
+	sta vdctab+VCCY_CHR_VDISP
+	lda #9
+	sta vdctab+VCCY_HPOS
+	lda #0
+	sta vdctab+VCCY_HSCRL
+		
 
 &setviccy 
 	lda #SPEED

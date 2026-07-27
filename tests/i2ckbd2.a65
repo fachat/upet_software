@@ -76,7 +76,7 @@ bloop	lda pwm_buf,y
 	jsr i2c_sendbyt
 	bcs end
 	iny
-	cpy #6
+	cpy #2
 	bcc bloop
 	ldx #0
 	beq end
@@ -227,8 +227,9 @@ err28	ldx #$28
 	rts
 
 
-pwm_buf	.byt 1		; LP_LINDECAY
-	.byt 10		; chain 1, key 0 
+pwm_buf	;.byt 1		; LP_LINDECAY
+	.byt 64		; SP_KEYPRESS
+	.byt 79		; chain 1, key 0 
 	.byt 64		; R
 	.byt 64		; G
 	.byt 64		; B
