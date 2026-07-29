@@ -9,7 +9,7 @@ CHAR	=$80000+3*16
 irqvec	=$90
 
 VDC	=$e880
-VCTRL	=$e800
+VCTRL	=$e807
 SCTRL	=$e803
 
 SPEED	=3

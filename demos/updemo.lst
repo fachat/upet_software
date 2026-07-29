@@ -123,7 +123,7 @@ updemo.a65
     9 A:1000                                    irqvec=$90
 
    11 A:1000                                    VDC=$e880
-   12 A:1000                                    VCTRL=$e800
+   12 A:1000                                    VCTRL=$e807
    13 A:1000                                    SCTRL=$e803
 
    15 A:1000                                    SPEED=3
@@ -1827,7 +1827,7 @@ updemo.a65
  1728 A:1143  a9 03                              lda #SPEED
  1729 A:1145  8d 03 e8                           sta SCTRL                ; 12 MHz CPU
  1730 A:1148  a9 40                              lda #%01000000             ; 40 column, display enable, video win 4k
- 1731 A:114a  8d 00 e8                           sta VCTRL
+ 1731 A:114a  8d 07 e8                           sta VCTRL
  1732 A:114d  a2 20                              ldx #VCCY_CTRL               ; r32
  1733 A:114f  a9 10                              lda #VCCY_CTRL_DISPEN
  1734 A:1151  20 fe 10                           jsr sreg                ; disable uPET compat mode

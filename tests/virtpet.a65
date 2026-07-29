@@ -9,7 +9,6 @@
 ; using the mapping registers.
 ;
 
-VCTRL	=$e800
 MCTRL	=$e801
 BANK	=$e802
 SPEED	=$e803
