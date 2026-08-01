@@ -23,22 +23,22 @@
 2000 rem left
 2010 if m$="p" then poke r,38:v=peek(d)-1:poke d,(v+abs(v))/2:return
 2050 if m$="s" then poke r,25:v=(peek(d)and15)-1:poke d,(peek(d)and16)or((v+abs(v))/2):return
-2060 if m$="m" then poke r,48+s*4:v=peek(p):a=peek(p):v=v+256*(peek(p)and3):v=v-1:v=(v+abs(v))/2:poke r,48+s*4:poke d,v and255:poke r,50+s*4:poke d,(peek(d) and 240) + v/256
+2060 if m$="m" then poke r,64+s*4:v=peek(p):a=peek(p):v=v+256*(peek(p)and3):v=v-1:v=(v+abs(v))/2:poke r,64+s*4:poke d,v and255:poke r,66+s*4:poke d,(peek(d) and 240) + v/256
 2090 return
 2100 rem right
 2110 if m$="p" then poke r,38:poke d,peek(d)+1:return
 2150 if m$="s" then poke r,25:poke d,peek(d)+1:return
-2160 if m$="m" then poke r,48+s*4:v=peek(p):a=peek(p):v=v+256*(peek(p)and3):v=v+1:v=v and 1023:poke r,48+s*4:poke d,v and255:poke r,50+s*4:poke d,(peek(d) and 240) + v/256
+2160 if m$="m" then poke r,64+s*4:v=peek(p):a=peek(p):v=v+256*(peek(p)and3):v=v+1:v=v and 1023:poke r,64+s*4:poke d,v and255:poke r,66+s*4:poke d,(peek(d) and 240) + v/256
 2190 return
 2200 rem up
 2210 if m$="p" then poke r,39:v=peek(d)-1:poke d,(v+abs(v))/2:return
 2250 if m$="s" then poke r,24:v=(peek(d)and15)-1:poke d,(peek(d)and16)or((v+abs(v))/2):return
-2260 if m$="m" then poke r,49+s*4:v=peek(p):v=v+256*int(peek(p)/16):v=v-1:v=(v+abs(v))/2:poke r,49+s*4:poke p,v and255:poke d,(peek(d) and 15) + (int(v/256)*16)
+2260 if m$="m" then poke r,65+s*4:v=peek(p):v=v+256*int(peek(p)/16):v=v-1:v=(v+abs(v))/2:poke r,65+s*4:poke p,v and255:poke d,(peek(d) and 15) + (int(v/256)*16)
 2290 return
 2300 rem down
 2310 if m$="p" then poke r,39:poke d,peek(d)+1:return
 2350 if m$="s" then poke r,24:poke d,peek(d)+1:return
-2360 if m$="m" then poke r,49+s*4:v=peek(p):v=v+256*int(peek(p)/16):v=v+1:v=v and 1023:poke r,49+s*4:poke p,v and255:poke d,(peek(d) and 15) + (int(v/256)*16)
+2360 if m$="m" then poke r,65+s*4:v=peek(p):v=v+256*int(peek(p)/16):v=v+1:v=v and 1023:poke r,65+s*4:poke p,v and255:poke d,(peek(d) and 15) + (int(v/256)*16)
 2390 return
 
 2400 rem "p"
@@ -69,26 +69,26 @@
 3420 return
 
 3600 rem "e" sprite width
-3610 for i=0 to 7:poke r,51+i*4
+3610 for i=0 to 7:poke r,67+i*4
 3620 rem v=peek(d):v=(v or 6) - (v and 6):poke d,v
 3625 v=peek(d):v=(v or 6) - (v and 6):poke d,v
 3630 next
 3640 return
 
 3700 rem "r" sprite raster prio
-3710 for i=0 to 7:poke r,51+i*4
+3710 for i=0 to 7:poke r,67+i*4
 3720 v=peek(d):v=(v or 16) - (v and 16):poke d,v
 3730 next
 3740 return
 
 3800 rem "S" sprite border prio
-3810 for i=0 to 7:poke r,51+i*4
+3810 for i=0 to 7:poke r,67+i*4
 3820 v=peek(d):v=(v or 32) - (v and 32):poke d,v
 3830 next
 3840 return
 
 3900 rem "f" sprite fine/80col mode
-3910 for i=0 to 7:poke r,51+i*4
+3910 for i=0 to 7:poke r,67+i*4
 3920 v=peek(d):v=(v or 64) - (v and 64):poke d,v
 3930 next
 3940 return
@@ -195,62 +195,67 @@
 11005 print chr$(142):poke 59468,14
 11007 poke r,32:poke d,20:rem disable pet compat mode so mode change works
 11010 poke r,42:poke d, 10*16+15:rem sprite base $1afxx (sprite pointer)
+11011 poke r,63:poke d,4:rem sprite
 11100 rem sprite 0
 11110 poke 10*4096-8, 128:rem a15/14 from sprite base, b7 becomes a13 etc
-11120 poke r,48: poke p,27
+11120 poke r,64: poke p,27
 11121            poke p,29
 11122            poke p,0
 11123            poke p,1
-11130 poke r,80: poke d,15:rem white
 11190 rem sprite 1 top right
 11191 poke 40960-7,128+1
-11192 poke r,52:poke d,91
-11193 poke r,53:poke d,29
-11194 poke r,54:poke d,1
-11196 poke r,55:poke d,1
-11198 poke r,81:poke d,15:rem white
+11192 poke r,68:poke p,91
+11193           poke p,29
+11194           poke p,1
+11196           poke p,1
 11200 rem sprite 2 bottom left
 11201 poke 40960-6,128+2
-11202 poke r,56:poke d,27
-11203 poke r,57:poke d,228
-11204 poke r,58:poke d,0
-11205 poke r,59:poke d,1
-11206 poke r,82:poke d,15:rem white
+11202 poke r,72:poke p,27
+11203           poke p,228
+11204           poke p,0
+11205           poke p,1
 11210 rem sprite 3 bottom right
 11211 poke 40960-5,128+3
-11212 poke r,60:poke d,91
-11213 poke r,61:poke d,228
-11214 poke r,62:poke d,1
-11215 poke r,63:poke d,1
-11216 poke r,83:poke d,15:rem white
+11212 poke r,76:poke p,91
+11213           poke p,228
+11214           poke p,1
+11215           poke p,1
 11220 rem sprite 4 zero v middle h
 11221 poke 40960-4,128+4
-11222 poke r,64:poke d,186
-11223 poke r,65:poke d,1
-11224 poke r,66:poke d,0
-11225 poke r,67:poke d,1
-11226 poke r,84:poke d,15:rem white
+11222 poke r,80:poke p,186
+11223           poke p,1
+11224           poke p,0
+11225           poke p,1
 11230 rem sprite 5 middle v zero h
 11231 poke 40960-3,128+5
-11232 poke r,68:poke d,15  :rem 27
-11233 poke r,69:poke d,140 :rem 30
-11234 poke r,70:poke d,0
-11235 poke r,71:poke d,1
-11236 poke r,85:poke d,15:rem white
+11232 poke r,84:poke p,15  :rem 27
+11233           poke p,140 :rem 30
+11234           poke p,0
+11235           poke p,1
 11240 rem sprite 6 last bottom zero
 11241 poke 40960-2,128+6
-11242 poke r,72:poke d,186
-11243 poke r,73:poke d,0
-11244 poke r,74:poke d,16
-11245 poke r,75:poke d,1
-11246 poke r,86:poke d,15:rem white
+11242 poke r,88:poke p,186
+11243           poke p,0
+11244           poke p,16
+11245           poke p,1
 11250 rem sprite 7 right border
 11251 poke 40960-1,128+7
-11252 poke r,76:poke d,103
-11253 poke r,77:poke d,140
-11254 poke r,78:poke d,1
-11255 poke r,79:poke d,1
-11256 poke r,87:poke d,15:rem white
+11252 poke r,92:poke p,103
+11253           poke p,140
+11254           poke p,1
+11255           poke p,1
+
+11300 poke r,63:poke d,6:rem sprite cols
+11130 poke r,64:poke d,15:rem white
+11198 poke r,65:poke d,15:rem white
+11206 poke r,66:poke d,15:rem white
+11216 poke r,67:poke d,15:rem white
+11226 poke r,68:poke d,15:rem white
+11236 poke r,69:poke d,15:rem white
+11246 poke r,70:poke d,15:rem white
+11256 poke r,71:poke d,15:rem white
+
+11300 poke r,63:poke d,4:rem sprites again
 
 11999 return
 
@@ -269,21 +274,21 @@
 12202 print "s: h/v smooth scroll(24/25):";
 12205 poke r,24:print peek(p);",";peek(p);"{rvof}"
 
-12220 poke r,51:v=peek(d):if v and 6 then print"{rvon}";
+12220 poke r,67:v=peek(d):if v and 6 then print"{rvon}";
 12222 print "e: toggle sprite width/height{rvof}"
 
-12230 poke r,51:v=peek(d):if v and 16 then print"{rvon}";
+12230 poke r,67:v=peek(d):if v and 16 then print"{rvon}";
 12232 print "r: toggle sprite raster priority{rvof}"
 
-12240 poke r,51:v=peek(d):if v and 32 then print"{rvon}";
+12240 poke r,67:v=peek(d):if v and 32 then print"{rvon}";
 12242 print "S: toggle sprite border prio{rvof}"
 
-12250 poke r,51:v=peek(d):if v and 64 then print"{rvon}";
+12250 poke r,67:v=peek(d):if v and 64 then print"{rvon}";
 12252 print "f: toggle sprite fine/80col coords{rvof}"
 
 12300 rem sprite positions
 12305 print "m: ";
-12310 for i=0to7:poke r,48+i*4
+12310 for i=0to7:poke r,64+i*4
 12320 x=peek(p):y=peek(p):xy=peek(p):x=x+256*(xy and 3):y=y+256*((xy and 48)/16)
 12325 if m$="m" and i=s then print"{rvon}";
 12330 print i;": "x"/"y"{rvof} ";
