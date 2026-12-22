@@ -1,5 +1,5 @@
 
-PRGS=
+PRGS=rtcclock
 ASM=updemo #term
 
 all: $(PRGS) $(ASM)

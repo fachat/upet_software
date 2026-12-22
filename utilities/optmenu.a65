@@ -51,12 +51,17 @@ main	.(
 
 	cli
 	
+	; the options code masks options based on conf_detect1
+	jsr detect_hw
+
 	jsr do_options_init_xl
 
 @1	jsr do_options_xl
 	cmp #"x"
 	bne @1
 
+	; no interrupts until we are back in emulation mode
+	sei
 	ldx oldirq
 	stx $ffee
 
@@ -121,6 +126,93 @@ clrscreen_xl .(
 	.)
 
 ; -----------------------------------------
+; detect the hardware that boot_opts.a65 checks for in conf_detect1.
+;
+; This uses the same tests as detect_xs in boot_detect.a65, but restores the
+; registers, and does not touch any other device, as we are called from
+; the running system.
+; Only uses AC, so is independent from the index register size
+
+detect_hw .(
+	php
+	sei
+
+	lda #0
+	sta conf_detect1
+
+	; ---------------------
+	; 1st UART, using the loopback mode
+	.(
+	lda UART1+UART_MCR
+	pha
+	lda #$10
+	sta UART1+UART_MCR
+	lda UART1+UART_MSR
+	and #$f0
+	bne nodev
+	lda #$1f
+	sta UART1+UART_MCR
+	lda UART1+UART_MSR
+	and #$f0
+	cmp #$f0
+	bne nodev
+	lda #DETECT1_UART1
+	jsr add_detect
+nodev	pla
+	sta UART1+UART_MCR
+	.)
+
+	; ---------------------
+	; 2nd UART
+	.(
+	lda UART2+UART_MCR
+	pha
+	lda #$10
+	sta UART2+UART_MCR
+	lda UART2+UART_MSR
+	and #$f0
+	bne nodev
+	lda #$1f
+	sta UART2+UART_MCR
+	lda UART2+UART_MSR
+	and #$f0
+	cmp #$f0
+	bne nodev
+	lda #DETECT1_UART2
+	jsr add_detect
+nodev	pla
+	sta UART2+UART_MCR
+	.)
+
+	; ---------------------
+	; 2nd VIA
+	.(
+	lda VIA2+VIA_PCR
+	pha
+	and #%00010001
+	sta VIA2+VIA_PCR
+	cmp VIA2+VIA_PCR
+	bne nodev
+	ora #%01100110
+	sta VIA2+VIA_PCR
+	cmp VIA2+VIA_PCR
+	bne nodev
+	lda #DETECT1_VIA2
+	jsr add_detect
+nodev	pla
+	sta VIA2+VIA_PCR
+	.)
+
+	plp
+	rts
+
+add_detect
+	ora conf_detect1
+	sta conf_detect1
+	rts
+	.)
+
+; -----------------------------------------
 
 oldirq	.word 0
 
@@ -129,7 +221,11 @@ opt0	.byt 0
 opt1	.byt 0
 opt2	.byt 0
 optu	.byt 0
-optkbd	.byt 0
+
+	; those are in boot_start.a65 for the actual boot code
+conf_detect1	.byt 0	; the hardware DETECT1_* bits
+conf_bootkbd	.byt 0	; the keyboard BOOTKBD_* bits
+
 lastopt	.byt 0
 char	.byt 0
 shift	.byt 0
@@ -139,6 +235,10 @@ PIA_PA  =0
 PIA_CRA =1
 PIA_PB  =2
 PIA_CRB =3
+
+UART1	=$e818
+UART2	=$e828
+VIA2	=$e850
 
 SPICTRL	=$e808
 SPIDATA	=$e809
@@ -152,5 +252,8 @@ TC_CUP	=17+128
 TC_CDWN	=17
 
 	.include "via6522.i65"
+	.include "uart.i65"
+	.include "detect.i65"
+	.include "boot_opts.i65"
 	.include "boot_opts.a65"
 

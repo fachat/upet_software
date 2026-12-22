@@ -31,6 +31,9 @@ link	.word 0
 
 	jsr flash_init
 
+	jsr write_verify
+	jsr input_verify
+
 	jsr write_msg
 	jsr write_fname
 	
@@ -72,24 +75,35 @@ loop
 	jsr STDOUT
 
 	jsr read_sector
-	bcs end
+	bcs err			; read error, nothing usable in buffer
 	jsr flash_write
+	bcs err			; $fe = flash is write protected
+
+	lda verify
+	beq noverify
+	jsr flash_verify
+	bcs err			; $fd = flash differs from buffer
+	lda #"V"
+	jsr STDOUT
+noverify
+	lda status
+	bne end			; that was the last sector
 
 	inc sector_address
 	bne loop
 	inc sector_address+1
 	bne loop
-end
+end	jsr write_ok
+	jmp prtsum
+
 err	pha
 	lda #":"
 	jsr STDOUT
 	pla
-	cmp #$40
-	beq iseof
 	jsr HEXOUT
-iseof	lda #"-"
+	lda #"-"
 	jsr STDOUT
-	lda checksum+1
+prtsum	lda checksum+1
 	jsr HEXOUT
 	lda checksum
 	jsr HEXOUT
@@ -100,6 +114,11 @@ iseof	lda #"-"
 
 ; -----------------------------------------
 
+; read the next 4k into the sector buffer
+; C=0 -> buffer is valid. status is $40 if this was the last sector; what
+;	 is left of the sector after the end of the file is filled with $ff
+; C=1 -> read error, status in A
+
 read_sector .(
 	jsr setup_ptr
 
@@ -107,11 +126,16 @@ read_sector .(
 	jsr CHKIN
 
 	ldx #16		; pages = 4k
-blkloop
 	ldy #0
 bytloop
 	jsr STDIN
 	
+	pha
+	lda $96
+	and #%10111111	; anything but EOF?
+	bne rderr
+	pla
+
 	pha
 	clc
 	adc checksum
@@ -122,16 +146,39 @@ bytloop
 
 	sta (sector_ptr),y
 	iny
-	bne bytloop
-
+	bne nopage
 	inc sector_ptr+1
-
 	dex
-	bne blkloop
-
-	jsr CLRCH
+nopage
 	lda $96
-	cmp #1
+	bne fillup
+	txa
+	bne bytloop
+	beq done
+
+fillup	; fill up the rest of the sector
+	txa
+	beq done
+	lda #$ff
+fill	sta (sector_ptr),y
+	iny
+	bne fill
+	inc sector_ptr+1
+	dex
+	bne fill
+
+done	lda $96
+	sta status
+	jsr CLRCH
+	clc
+	rts
+
+rderr	pla
+	lda $96
+	pha
+	jsr CLRCH
+	pla
+	sec
 	rts
 	.)
 
@@ -165,6 +212,20 @@ SPOUT   lda #" "
 
 ; -----------------------------------------
 
+; read a line; set verify to non-zero if it starts with "Y"
+input_verify .(
+	ldx #0
+	stx verify
+	jsr STDIN
+	cmp #"Y"
+	bne @2
+	inc verify
+@1	jsr STDIN
+@2	cmp #13
+	bne @1
+	rts
+	.)
+
 input_fname .(
 	ldy #0
 @1	jsr STDIN
@@ -187,6 +248,12 @@ write_actual
 write_loading
 	ldy #loading-txts
 	.byt $2c
+write_ok
+	ldy #ok_msg-txts
+	.byt $2c
+write_verify
+	ldy #verify_msg-txts
+	.byt $2c
 write_msg 
 	ldy #msg-txts
 	.byt $2c
@@ -207,6 +274,11 @@ txts	=*
 
 msg	.asc 13,10, "ENTER FILENAME FOR SPI IMAGE:",13,10,0
 
+verify_msg
+	.asc 13,10, "VERIFY AFTER WRITE (Y/N)? N",$9d,0
+
+ok_msg	.asc 13,10, "OK, CHECKSUM IS $",0
+
 loading	.asc 13,10, "LOADING FILE: ",0
 
 default_filename
@@ -221,6 +293,8 @@ actual_filename
 ; -----------------------------------------
 
 checksum	.word 0
+status		.byt 0
+verify		.byt 0
 tmp		.byt 0
 ;tmpw		.word 0
 cntr		.word 0

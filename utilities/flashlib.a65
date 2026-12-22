@@ -27,6 +27,42 @@ SPI_SELECT	=1
 	.)
 
 ;------------------------------
+; compare a 4k block in flash with the sector buffer
+; C=0 -> same, C=1 -> different, A=$fd
+&flash_verify .(
+	php
+	sei
+
+	jsr send_read_p
+
+	jsr send_address
+
+	jsr setup_ptr
+
+	ldx #16		; # pages
+	ldy #0
+@1	jsr spi_read
+	cmp (sector_ptr),y
+	bne differ
+	iny
+	bne @1
+	inc sector_ptr+1
+	dex
+	bne @1
+
+	jsr spi_deselect
+	plp
+	clc
+	rts
+
+differ	jsr spi_deselect
+	plp
+	lda #<-3
+	sec
+	rts
+	.)
+
+;------------------------------
 ; write a 4k block - erase first then write
 &flash_write .(
 	php
@@ -42,16 +78,15 @@ SPI_SELECT	=1
 	lda #%00000000
 	jsr write_status
 
+	; note: do not check WEL (bit 1) here, the chip resets it with
+	; the write status instruction. WREN is sent before erase and write
 	jsr read_status
-	eor #%00000010
-	and #%10011110
+	and #%10011100
 	beq wrenabled
 	; is write protected, at least in parts
 
 	plp
-	;lda #<-1
-	.byt $2c
-wperr	lda #<-2
+	lda #<-2
 	sec
 	rts
 wrenabled
